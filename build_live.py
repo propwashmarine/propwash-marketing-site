@@ -34,6 +34,8 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){{dataLayer.push(arguments);}}
 gtag('js', new Date());
 gtag('config', '{GA_MEASUREMENT_ID}');
+// Lead tracking: phone taps + form submits (thank-you page) as GA4 events
+document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)gtag('event','phone_call_click');}});if(location.pathname.indexOf('/thank-you')===0)gtag('event','generate_lead');
 </script>"""
 
 def inject_ga(path):
