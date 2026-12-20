@@ -1236,6 +1236,10 @@ _ga_pages += [d / "index.html" for d in city_outputs]
 for _p in _ga_pages:
     inject_ga(_p)
 
+# Recent work pages, blog posts, city "Recent work" strips and their sitemap entries.
+import build_content
+build_content.main()
+
 if DIST.exists():
     shutil.rmtree(DIST)
 (DIST / "assets" / "logo").mkdir(parents=True)
@@ -1255,6 +1259,11 @@ shutil.copytree(membership_directory, DIST / membership_directory.name)
 shutil.copytree(services_directory, DIST / services_directory.name)
 shutil.copytree(gallery_directory, DIST / gallery_directory.name)
 shutil.copytree(faq_directory, DIST / faq_directory.name)
+for _extra in ("work", "blog", "content"):
+    if (ROOT / _extra).exists():
+        shutil.copytree(ROOT / _extra, DIST / _extra)
+if (ROOT / "assets" / "work").exists():
+    shutil.copytree(ROOT / "assets" / "work", DIST / "assets" / "work")
 print(f"Built {ROOT / 'index.html'} ({len(document.encode()):,} bytes)")
 print(f"Built {len(city_outputs)} city landing page(s): {', '.join(path.name for path in city_outputs)}")
 print(f"Built the membership landing page at {membership_directory}")
