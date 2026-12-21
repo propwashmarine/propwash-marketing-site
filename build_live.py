@@ -315,9 +315,9 @@ CITY_DATA = {
         "hero_image": "assets/v4/memberPlatinum.webp",
         "neighbors": ["jupiter", "delray-beach"],
         "title": "Mobile Boat Detailing in Palm Beach, FL | Propwash Marine",
-        "meta_description": "Private dockside boat detailing in Palm Beach along the Lake Worth Lagoon and Intracoastal, with full details, correction and protection plans.",
+        "meta_description": "Boat detailing in Palm Beach at your Slip or private dock on the Lake Worth Lagoon: washes, Full Details, wax, correction and ceramic coating.",
         "intro": [
-            "We bring mobile detailing to Palm Beach boats along the Lake Worth Lagoon and Intracoastal Waterway.",
+            "We do mobile boat detailing in Palm Beach at your Slip, for boats along the Lake Worth Lagoon and Intracoastal Waterway.",
             "Private dockage lines the estates near the Worth Avenue section, while ocean access runs through the Palm Beach (Lake Worth) Inlet by the Port of Palm Beach.",
             "Peanut Island is a nearby anchorage, and every service is planned around the boat's location, condition and care requirements.",
         ],
@@ -956,12 +956,12 @@ document = f'''<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>South Florida Mobile Boat Detailing | Propwash Marine</title>
+<title>Mobile Boat Detailing Services in South Florida | Propwash</title>
 <meta name="description" content="Dockside boat detailing from Stuart to Fort Lauderdale. Captain's Washes, Full Details, correction, wax, ceramic coating and recurring maintenance plans.">
 <link rel="canonical" href="https://propwashmarine.com/">
 <meta name="theme-color" content="#0A1A2F">
 <meta property="og:type" content="website">
-<meta property="og:title" content="South Florida Mobile Boat Detailing | Propwash Marine">
+<meta property="og:title" content="Mobile Boat Detailing Services in South Florida | Propwash">
 <meta property="og:description" content="Salt never sleeps. Neither do we. Dockside boat detailing from Stuart to Fort Lauderdale.">
 <meta property="og:image" content="https://propwashmarine.com/assets/v4/hero-poster.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
