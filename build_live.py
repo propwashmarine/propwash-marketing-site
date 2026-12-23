@@ -36,7 +36,8 @@ gtag('js', new Date());
 gtag('config', '{GA_MEASUREMENT_ID}');
 // Lead tracking: phone taps + form submits (thank-you page) as GA4 events
 document.addEventListener('click',function(e){{var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)gtag('event','phone_call_click');}});if(location.pathname.indexOf('/thank-you')===0)gtag('event','generate_lead');
-</script>"""
+</script>
+<script src="/lead-source.js" defer></script>"""
 
 def inject_ga(path):
     if not path.exists():
@@ -899,7 +900,7 @@ old_quote = """function completePreview(){if(!form.reportValidity())return;const
 byId('pw-preview-request').addEventListener('click',completePreview);
 form.addEventListener('submit',e=>{e.preventDefault();completePreview();});"""
 new_quote = """function pwVal(f,n){const el=f.querySelector('[name="'+n+'"]');return el&&typeof el.value==='string'?el.value.trim():'';}
-function pwIntake(formEl,payload,send,onOk){const label=send.firstChild.textContent;const data=new FormData(formEl);const old=formEl.querySelector('.pw-intake-error');if(old)old.remove();send.disabled=true;send.firstChild.textContent='Sending ';const backup=fetch('/',{method:'POST',body:data}).catch(()=>{});const saved=fetch('/.netlify/functions/lead-intake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}).then(r=>r.ok?r.json():null).then(d=>!!(d&&d.ok===true)).catch(()=>false);Promise.all([saved,Promise.race([backup,new Promise(r=>setTimeout(r,4000))])]).then(([ok])=>{if(ok){onOk();return;}send.disabled=false;send.firstChild.textContent=label;const p=document.createElement('p');p.className='pw-formnote pw-formerror pw-intake-error';p.setAttribute('role','alert');p.textContent='Something went wrong — call or text us at (561) 291-8554.';send.parentNode.after(p);});}
+function pwIntake(formEl,payload,send,onOk){const label=send.firstChild.textContent;const data=new FormData(formEl);const old=formEl.querySelector('.pw-intake-error');if(old)old.remove();send.disabled=true;send.firstChild.textContent='Sending ';const backup=fetch('/',{method:'POST',body:data}).catch(()=>{});const saved=fetch('/.netlify/functions/lead-intake',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...payload,attribution:window.pwLeadSource?window.pwLeadSource():null})}).then(r=>r.ok?r.json():null).then(d=>!!(d&&d.ok===true)).catch(()=>false);Promise.all([saved,Promise.race([backup,new Promise(r=>setTimeout(r,4000))])]).then(([ok])=>{if(ok){onOk();return;}send.disabled=false;send.firstChild.textContent=label;const p=document.createElement('p');p.className='pw-formnote pw-formerror pw-intake-error';p.setAttribute('role','alert');p.textContent='Something went wrong — call or text us at (561) 291-8554.';send.parentNode.after(p);});}
 form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const photo=byId('pw-photo');pwIntake(form,{type:'quote',company:pwVal(form,'bot-field'),boatLength:pwVal(form,'length'),makeModel:pwVal(form,'make'),boatLocation:pwVal(form,'location'),serviceInterest:pwVal(form,'service'),firstName:pwVal(form,'firstName'),lastName:pwVal(form,'lastName'),phone:pwVal(form,'phone'),email:pwVal(form,'email'),referralSource:pwVal(form,'source'),notes:pwVal(form,'notes'),photoAttached:!!(photo&&photo.files&&photo.files.length),formSource:'home'},byId('pw-preview-request'),()=>{location.href='/thank-you.html';});});"""
 script = require_replace(script, old_quote, new_quote)
 
@@ -1251,7 +1252,7 @@ for filename in ("brandmark.png", "wordmark.png", "favicon.png", "favicon-32x32.
     shutil.copy2(ROOT / "assets" / "logo" / filename, DIST / "assets" / "logo" / filename)
 for filename in ("hero-v4.mp4",):
     shutil.copy2(ROOT / "assets" / "video" / filename, DIST / "assets" / "video" / filename)
-for filename in ("index.html", "thank-you.html", "privacy.html", "terms.html", "refund.html", "robots.txt", "sitemap.xml", "llms.txt", "_redirects"):
+for filename in ("index.html", "thank-you.html", "privacy.html", "terms.html", "refund.html", "robots.txt", "sitemap.xml", "llms.txt", "_redirects", "lead-source.js"):
     shutil.copy2(ROOT / filename, DIST / filename)
 for city_directory in city_outputs:
     shutil.copytree(city_directory, DIST / city_directory.name)

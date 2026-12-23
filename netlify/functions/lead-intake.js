@@ -6,6 +6,8 @@
 // notification after it — an email failure is logged, never shown to the
 // visitor and never blocks the lead.
 
+const { leadSource } = require("../lib/lead-source");
+
 const RESEND_ENDPOINT = "https://api.resend.com/emails";
 // Must be on a Resend-verified domain (propwashmarine.com). Not a real inbox;
 // replies go to the customer via reply_to.
@@ -126,6 +128,8 @@ function buildFieldRows(type, record) {
       ["Notes", record.notes]
     );
   }
+  const origin = leadSource(record.attribution, record.referralSource);
+  rows.push(["Came from", origin.source_detail || origin.source], ["First page they saw", origin.landing_page]);
   return rows;
 }
 
@@ -181,9 +185,6 @@ const BASE44_LEAD_URL = "https://propwash.base44.app/functions/createLead";
 const BASE44_MEMBERSHIP_URL = "https://propwash.base44.app/functions/createMembershipRequest";
 const BASE44_TIMEOUT_MS = 8000; // stay inside Netlify's 10s function limit
 
-// Referral options on the form that the Lead.source enum spells differently.
-const LEAD_SOURCE_ALIASES = { Nextdoor: "Next Door" };
-
 async function writeToBackend(record) {
   const apiKey = (process.env.BASE44_API_KEY || "").trim();
   if (!apiKey) throw new Error("BASE44_API_KEY is not configured.");
@@ -231,7 +232,7 @@ function toLead(r) {
     maker: clean(r.makeModel),
     location: clean(r.boatLocation),
     service: clean(r.serviceInterest),
-    source: LEAD_SOURCE_ALIASES[referral] || referral || "Website",
+    ...leadSource(r.attribution, referral),
     notes: [
       clean(r.notes),
       extraNotes([
@@ -250,7 +251,7 @@ function toMembershipRequest(r) {
     requested_tier: tierOf(r),
     boat_length: clean(r.boatLength),
     maker: clean(r.makeModel),
-    source: "Website",
+    ...leadSource(r.attribution, r.referralSource),
     notes: [
       clean(r.platinumInterest),
       clean(r.careGoals),
