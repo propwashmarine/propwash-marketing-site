@@ -5,3 +5,22 @@
 /privacy   /privacy.html   200
 /terms     /terms.html     200
 /refund    /refund.html    200
+
+# Tracked short links for bios, cards and print. The tags tell the CRM where a
+# lead came from (see netlify/lib/lead-source.js). Temporary redirects, so a
+# destination can change later without reprinting anything.
+/ig          /?utm_source=instagram&utm_medium=social&utm_campaign=bio             302
+/ig-story    /?utm_source=instagram&utm_medium=social&utm_campaign=story           302
+/fb          /?utm_source=facebook&utm_medium=social&utm_campaign=page             302
+/fb-group    /?utm_source=facebook&utm_medium=social&utm_campaign=group            302
+/nextdoor    /?utm_source=nextdoor&utm_medium=social                               302
+/tiktok      /?utm_source=tiktok&utm_medium=social&utm_campaign=bio                302
+/youtube     /?utm_source=youtube&utm_medium=social                                302
+/linkedin    /?utm_source=linkedin&utm_medium=social                               302
+/card        /?utm_source=business-card&utm_medium=print#pw-quote                  302
+/truck       /?utm_source=truck&utm_medium=print#pw-quote                          302
+/boatshow    /?utm_source=boat-show&utm_medium=event&utm_campaign=palm-beach-2027  302
+
+# Dock mailers and door-knock sheets print /dock?c=CODE.
+/dock  c=:code  /?utm_source=dock-mail&utm_medium=print&utm_campaign=:code#pw-quote  302
+/dock           /?utm_source=dock-mail&utm_medium=print#pw-quote                     302

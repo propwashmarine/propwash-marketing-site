@@ -224,6 +224,7 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
       var payload={};
       new FormData(form).forEach(function(value,key){payload[key]=value;});
       if(payload.serviceInterest==='Platinum'){payload.type='invite';}
+      if(window.pwLeadSource){payload.attribution=window.pwLeadSource();}
       button.disabled=true;
       button.textContent='Sending…';
       note.textContent='';
