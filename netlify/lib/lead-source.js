@@ -20,7 +20,10 @@ const TAGGED = {
   "dock-mail": ["Other", "Dock mailer"],
   rebook_nudge: ["Repeat Customer", "Rebook reminder"],
 };
-const TAG_ALIASES = { ig: "instagram", fb: "facebook", "next-door": "nextdoor", yt: "youtube" };
+// ig, fb, msg and an are what Meta fills in for {{site_source_name}} on an ad.
+const TAG_ALIASES = {
+  ig: "instagram", fb: "facebook", msg: "facebook", an: "facebook", "next-door": "nextdoor", yt: "youtube", tt: "tiktok",
+};
 
 // Referring site -> [CRM source, label]. First match wins.
 const REFERRERS = [
@@ -65,10 +68,13 @@ function trackedOrigin(a) {
     const key = a.utm_source.toLowerCase();
     const name = TAG_ALIASES[key] || key;
     const [source, label] = Object.hasOwn(TAGGED, name) ? TAGGED[name] : ["Other", sentence(words(a.utm_source))];
-    const ad = PAID_MEDIUM.test(a.utm_medium.toLowerCase()) ? "ad" : "";
     // A dock code is an identifier, so its dash stays: "Dock mailer BOCA-12".
     const campaign = name === "dock-mail" ? a.utm_campaign.toUpperCase() : words(a.utm_campaign);
-    return { source, detail: [label, ad, campaign].filter(Boolean).join(" ") };
+    // The CRM's lead results give "Instagram ad" its own row, so keep this shape.
+    if (PAID_MEDIUM.test(a.utm_medium.toLowerCase())) {
+      return { source, detail: [`${label} ad`, campaign].filter(Boolean).join(" · ") };
+    }
+    return { source, detail: [label, campaign].filter(Boolean).join(" ") };
   }
   if (Object.hasOwn(AD_CLICKS, a.click_id)) {
     const [source, detail] = AD_CLICKS[a.click_id];
@@ -93,7 +99,11 @@ const FIELDS = {
 function leadSource(attribution, answer) {
   const raw = attribution && typeof attribution === "object" ? attribution : null;
   const a = {};
-  for (const [field, max] of Object.entries(FIELDS)) a[field] = text(raw && raw[field], max);
+  for (const [field, max] of Object.entries(FIELDS)) {
+    const value = text(raw && raw[field], max);
+    // An ad preview can leave Meta's {{campaign.name}} unfilled.
+    a[field] = value.includes("{{") ? "" : value;
+  }
 
   const said = text(answer, 50);
   const tracked = trackedOrigin(a);

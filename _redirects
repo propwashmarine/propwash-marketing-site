@@ -15,6 +15,8 @@
 /fb-group    /?utm_source=facebook&utm_medium=social&utm_campaign=group            302
 /nextdoor    /?utm_source=nextdoor&utm_medium=social                               302
 /tiktok      /?utm_source=tiktok&utm_medium=social&utm_campaign=bio                302
+/tt          /?utm_source=tiktok&utm_medium=social&utm_campaign=bio                302
+/yt          /?utm_source=youtube&utm_medium=social                                302
 /youtube     /?utm_source=youtube&utm_medium=social                                302
 /linkedin    /?utm_source=linkedin&utm_medium=social                               302
 /card        /?utm_source=business-card&utm_medium=print#pw-quote                  302
