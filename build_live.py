@@ -74,8 +74,8 @@ CITY_ORDER = [
     ("fort-lauderdale", "Fort Lauderdale"),
 ]
 
-# Verified local facts and page-specific copy live here. The builder never fills
-# blank local fields or invents place names.
+# Page-specific city copy. Check every local fact against a source before adding it
+# (rules: propwash-wake/website/WRITING.md).
 CITY_DATA = {
     "boca-raton": {
         "city": "Boca Raton",
@@ -110,154 +110,114 @@ CITY_DATA = {
     "delray-beach": {
         "city": "Delray Beach",
         "county": "Palm Beach County",
-        "waterways": ["the Intracoastal Waterway", "Lake Boca"],
-        "marinas": ["the Delray Beach City Marina", "Delray Harbor Club Marina"],
-        "ramps": ["Knowles Park", "Mangrove Park"],
-        "neighborhoods": ["the Marina Historic District", "the Atlantic Avenue corridor"],
-        "local_note": "The City Marina sits in the historic Marina District right on the Intracoastal, a short walk off Atlantic Avenue.",
         "hero_image": "assets/v4/gallery1.webp",
         "neighbors": ["boca-raton", "deerfield-beach"],
         "title": "Mobile Boat Detailing in Delray Beach, FL | Propwash Marine",
-        "meta_description": "Dockside boat detailing in Delray Beach along the Intracoastal and Lake Boca, including full details, correction, coatings and maintenance.",
+        "meta_description": "Boat detailing in Delray Beach at your dock, lift or Slip, including liveaboards at the City Marina. We're based next door in Boca Raton.",
         "intro": [
-            "We bring dockside boat detailing to Delray Beach boats kept along the Intracoastal Waterway and Lake Boca.",
-            "Service is available around the Delray Beach City Marina, Delray Harbor Club Marina and the city's listed launch points.",
-            "We assess the actual finish before shaping a one-time service or ongoing care schedule.",
+            "Delray Beach is the next town up from us, so getting to your boat is easy. We'll wash, detail, wax or ceramic coat it wherever it's tied up.",
+            "Call or send the boat's details, and we'll write up a price. You can be at work while we do it.",
         ],
-        "services_lead": "For Delray Beach owners, the starting point is the boat itself: how the finish looks, where it is kept and what it needs before the next run.",
-        "services_heading": "Built around your boat.",
-        "process_lead": "From the first Delray Beach photo to the final visit record, the scope stays tied to the boat's real condition and access.",
-        "process_heading": "How a visit comes together.",
-        "services": [
-            ("Captain's Wash", "This one-time exterior wash removes salt and everyday grime when the boat needs focused attention outside a membership."),
-            ("Full Detail", "A full reset reaches brightwork, hatch lips, storage areas, upholstery, interior surfaces, rust marks and staining."),
-            ("Wax Protection", "Machine application follows proper surface preparation to leave the gelcoat glossier and better protected."),
-            ("Compound + Polish", "We tailor correction to the level of oxidation, polish the finish and wet sand only where the condition calls for it."),
-            ("Ceramic Coating", "Preparation is defined first, then the ceramic package is matched to the boat and its expected maintenance."),
-            ("Membership Plans", "Recurring Delray Beach care combines a chosen wash cadence with visit photos, records and scheduled deeper work."),
+        "local_heading": "Living aboard? We'll work around you.",
+        "local_body": [
+            "The Delray Beach City Marina has a couple dozen Slips, and some of the people in them live on their boats. Detailing a home is different from detailing a boat that's locked up. We need to know which parts you're using, when you want quiet and what should stay where it is.",
+            "Tell us that up front and we can do the outside one day and the cabin another.",
         ],
-        "steps": [
-            ("Begin with your Delray boat.", "Provide the length, make, storage location and useful close-ups of anything that needs attention."),
-            ("Receive a tailored recommendation.", "The proposed work reflects the boat's finish rather than a preset package chosen sight unseen."),
-            ("Pick a workable visit.", "We arrange access at the Slip, launch area, lift or driveway and arrive with the required equipment."),
-            ("Review the Delray result.", "The Owner Portal keeps completed-visit images, invoices and service history together for later reference."),
+        "local_notes": [
+            ("At the City Marina", "Let the marina office know we're coming, and tell us if they have rules about hoses, products or parking."),
+            ("Behind your house", "We need a way to the dock and a working spigot. If a gate or alarm is involved, send the code before the day."),
         ],
-        "cta_title": "Tell us about your Delray Beach boat.",
-        "cta_body": "Share the vessel, its location and the areas that need work. We will recommend the right scope and follow up with a custom quote.",
+        "faqs": [
+            ("Can you clean the cabin while I'm living in it?", "Yes. Clear off the surfaces you want done and put away valuables. We'll agree on the areas and the hours before we start."),
+            ("Do you go to Boynton Beach and Gulf Stream?", "Yes, we cover both."),
+            ("Can I book one wash without joining a plan?", "Yes. That's our Captain's Wash. If the boat has rust spots or stains a wash won't fix, we'll tell you a Full Detail makes more sense."),
+        ],
+        "cta_title": "We're one town over.",
+        "cta_body": "Tell us the make, the length and which dock it's on in Delray. The quote is free.",
     },
     "deerfield-beach": {
         "city": "Deerfield Beach",
         "county": "Broward County",
-        "waterways": ["the Intracoastal Waterway", "the Hillsboro Inlet", "the Hillsboro River"],
-        "marinas": ["Cove Marina", "Marina One", "Pennell's Marine"],
-        "ramps": ["Pioneer Park"],
-        "neighborhoods": ["The Cove"],
-        "local_note": "A serious offshore-fishing community built around the Hillsboro Inlet; Cove Marina sits on the Intracoastal just south of it, where boats stage before dawn runs.",
         "hero_image": "assets/v4/gallery3.webp",
         "neighbors": ["boca-raton", "lighthouse-point"],
         "title": "Boat Detailing in Deerfield Beach, FL | Propwash Marine",
-        "meta_description": "Boat detailing in Deerfield Beach for vessels near the Hillsboro Inlet, Intracoastal and Hillsboro River, with mobile washes and finish care.",
+        "meta_description": "Boat detailing in Deerfield Beach for boats that fish: blood, bait and salt cleaned off, rust spots treated, gelcoat restored. We come to you.",
         "intro": [
-            "We bring mobile detailing to Deerfield Beach boats around the Intracoastal Waterway, Hillsboro Inlet and Hillsboro River.",
-            "Our mobile crew serves boats associated with Cove Marina, Marina One, Pennell's Marine and Pioneer Park access.",
-            "Each recommendation accounts for the finish, how the boat is stored and the care it receives between offshore runs.",
+            "If you fish out of Deerfield Beach, we'll clean up after it. We come to your dock, lift, Slip or driveway for anything from one wash to a full compound and polish.",
+            "Tell us the boat and how often it goes out. We'll put a price in writing.",
         ],
-        "services_lead": "Deerfield Beach owners can combine an immediate cleanup with the correction, protection or repeat schedule their boat actually requires.",
-        "services_heading": "Ready for the next run.",
-        "process_lead": "For a Deerfield appointment, useful photos and access details let us define the work before the crew reaches the boat.",
-        "process_heading": "A clearer service path.",
-        "services": [
-            ("Captain's Wash", "A thorough mobile wash handles the salt and deck buildup left behind when the Deerfield boat comes back in."),
-            ("Full Detail", "The reset covers exterior details, hatch edges, hardware, seating, compartments and requested interior cleaning."),
-            ("Wax Protection", "Prepared surfaces receive machine-applied wax to improve gloss and give the finish an added defense."),
-            ("Compound + Polish", "Correction reduces oxidation and restores clarity through a measured compound-and-polish sequence."),
-            ("Ceramic Coating", "Ceramic protection begins with the necessary cleaning and correction so the coating is never placed over a neglected surface."),
-            ("Membership Plans", "Planned visits help a Deerfield Beach boat stay cleaner between outings while giving the owner a photo record each time."),
+        "local_heading": "Fish blood doesn't wait.",
+        "local_body": [
+            "Rinsed off at the dock, blood is a two-minute job. Baked on by the next morning, it stains gelcoat and vinyl and gets into the texture of the non-skid. Bait and scales do the same thing in the fish box, and that's where the smell comes from.",
+            "Salt is slower. It sits in the rod holders, the hinges and the tower welds until rust runs down from them. A Full Detail goes after those spots by hand.",
         ],
-        "steps": [
-            ("Document the Deerfield boat.", "Send basic specifications, its usual location and photographs that show the overall condition."),
-            ("Define what the finish needs.", "We separate immediate cleaning from correction and protection before presenting the recommended scope."),
-            ("Confirm the access plan.", "Timing is coordinated around the marina, Pioneer Park, private dock, lift or driveway involved."),
-            ("Receive the service record.", "Once complete, the visit is supported by images and account details inside the Owner Portal."),
+        "local_notes": [
+            ("When you get back in", "Rinse the cockpit first, before the blood dries. Then do the rods, the tower and the outboards. Leave the fish box open so it can dry."),
+            ("If you launch at Pioneer Park", "That ramp is on the Hillsboro Canal and it's salt water, so the trailer needs a fresh water rinse as much as the boat does."),
         ],
-        "cta_title": "Get your Deerfield Beach boat ready.",
-        "cta_body": "Show us where the boat is kept and what the finish is doing. We will respond with the most useful next service.",
+        "faqs": [
+            ("Can you get old blood stains out of non-skid?", "Often. It takes a cleaner and a brush, and a stain that's been there for months may only fade. Send a photo and we'll give you an honest guess."),
+            ("Do you clean towers and hardtops?", "Yes. Tell us if the boat has a tower when you ask for a price, because it adds time."),
+            ("I fish every weekend. What plan makes sense?", "Weekly or every two weeks. Gold adds a Full Detail every month, which is what keeps rust and stains from piling up on a boat that works that hard."),
+        ],
+        "cta_title": "What are you fishing on?",
+        "cta_body": "Tell us the make, the length and if it has a tower. The quote is free.",
     },
     "pompano-beach": {
         "city": "Pompano Beach",
         "county": "Broward County",
-        "waterways": ["the Intracoastal Waterway", "the Hillsboro Inlet"],
-        "marinas": ["Sands Harbor Resort & Marina", "Aquamarina Hidden Harbour", "Hillsboro Inlet Marina"],
-        "ramps": ["Alsdorf Park"],
-        "neighborhoods": [],
-        "local_note": "Fast ocean access through the Hillsboro Inlet with no fixed bridges; Alsdorf Park on the NE 14th Street Causeway is the main public ramp.",
         "hero_image": "assets/v4/compound.webp",
         "neighbors": ["lighthouse-point", "fort-lauderdale"],
         "title": "Boat Detailing in Pompano Beach, FL | Propwash Marine",
-        "meta_description": "Mobile boat detailing in Pompano Beach near the Hillsboro Inlet and Intracoastal, with wash, polishing, ceramic and recurring care options.",
+        "meta_description": "Boat detailing in Pompano Beach in your driveway, on your lift or at your dock. Trailer boats, center consoles and yachts. Free quotes.",
         "intro": [
-            "We detail Pompano Beach boats based along the Intracoastal Waterway and near the Hillsboro Inlet.",
-            "We coordinate mobile service for vessels around Sands Harbor Resort & Marina, Aquamarina Hidden Harbour, Hillsboro Inlet Marina and Alsdorf Park.",
-            "The work can range from a direct wash to multi-stage finish restoration and scheduled upkeep.",
+            "Got a boat on a trailer in Pompano Beach? We'll detail it in your driveway. Boats on a lift or in a Slip are fine too.",
+            "Tell us what it is and what shape it's in, and we'll send a price in writing.",
         ],
-        "services_lead": "Pompano Beach boating can put salt back on a clean finish quickly, making the right preparation and care cadence more valuable than a generic package.",
-        "services_heading": "Salt handled at the source.",
-        "process_lead": "A few accurate details help us plan a Pompano visit around the boat, its access point and the result the owner wants.",
-        "process_heading": "Plan it. Clean it. Prove it.",
-        "services": [
-            ("Captain's Wash", "The Captain's Wash gives a Pompano Beach boat a deliberate top-to-bottom exterior cleanup after regular use."),
-            ("Full Detail", "Detailed attention extends through metalwork, hatches, seating, compartments, staining and selected cabin surfaces."),
-            ("Wax Protection", "Wax is machine-applied after preparation to sharpen the reflection and leave a useful sacrificial barrier."),
-            ("Compound + Polish", "A staged correction plan addresses dull or oxidized gelcoat before refining it to an even finish."),
-            ("Ceramic Coating", "Coating work includes the surface preparation needed for consistent bonding, gloss and maintainability."),
-            ("Membership Plans", "A repeat Pompano schedule keeps salt and light staining from becoming the next large detailing project."),
+        "local_heading": "A driveway is a good place to fix gelcoat.",
+        "local_body": [
+            "A trailer boat gets the same sun as one at a dock, and more of the hull is out in it. That's why the side facing south is often the chalky one. The good news is that on a trailer we can walk right up to nearly all of it, which makes compounding and polishing much easier than leaning off a dock.",
+            "If you launch at Alsdorf Park, the ramp puts you straight into the salt water of the Intracoastal. Rinse the boat and the trailer when you get home, brakes and rollers too.",
         ],
-        "steps": [
-            ("Introduce the Pompano vessel.", "Tell us the dimensions, model, storage arrangement and the visible issues you want solved."),
-            ("Match work to condition.", "Photos guide the initial recommendation for washing, detailing, oxidation removal or protective treatment."),
-            ("Arrange the mobile appointment.", "We settle the arrival window and access instructions for the marina, ramp, lift or home location."),
-            ("Keep the outcome on file.", "Post-visit documentation gives the owner a clear record of what the Pompano boat received."),
+        "local_notes": [
+            ("What we need in the driveway", "Room to walk all the way around, a hose, and an outlet if we're running polishers. Shade helps but we can do without it."),
+            ("If it's covered", "Pull the cover back now and then. Trapped damp grows mildew on the seats, and it's easier to catch early."),
         ],
-        "cta_title": "Plan the next Pompano Beach service.",
-        "cta_body": "Describe the boat and the result you are after. We will review the condition and prepare a practical quote.",
+        "faqs": [
+            ("How do I know if it needs compounding or just wax?", "Rub the hull with a dark cloth. White powder means oxidation, and that has to be compounded off. If the cloth stays clean and the hull still shines, wax is enough."),
+            ("Will my HOA let you work in the driveway?", "Check before you book. Some HOAs have rules on hours, water use or outside crews. Tell us what they are and we'll plan around them."),
+            ("Do you do small boats?", "Yes. Bay boats, skiffs and center consoles are all welcome. The price goes by length, so a small boat costs less."),
+        ],
+        "cta_title": "Send us the before picture.",
+        "cta_body": "A photo of each side, the length and the make are enough for us to start. The quote is free.",
     },
     "lighthouse-point": {
         "city": "Lighthouse Point",
         "county": "Broward County",
-        "waterways": ["the Intracoastal Waterway", "the Hillsboro Inlet"],
-        "marinas": ["Lighthouse Point Yacht Club"],
-        "ramps": [],
-        "neighborhoods": ["the deep-water canal district"],
-        "local_note": "A canal-front, deep-water community minutes from the Hillsboro Inlet and its historic lighthouse; the Yacht Club marina handles sport-fishing craft and yachts from 30 to 120 feet.",
         "hero_image": "assets/v4/detailTower.webp",
         "neighbors": ["deerfield-beach", "pompano-beach"],
         "title": "Boat Detailing in Lighthouse Point, FL | Propwash Marine",
-        "meta_description": "Dockside boat detailing in Lighthouse Point for canal-front boats near the Intracoastal and Hillsboro Inlet, from washes to finish protection.",
+        "meta_description": "Boat detailing in Lighthouse Point at the dock behind your house or your Slip. Regular washes, Full Details, compounding, wax and ceramic.",
         "intro": [
-            "We offer dockside detailing for Lighthouse Point boats throughout the deep-water canal district and along the Intracoastal Waterway.",
-            "The service area includes vessels at Lighthouse Point Yacht Club and boats positioned for access to the Hillsboro Inlet.",
-            "We shape each visit around surface condition, deck area, access and the owner's preferred level of upkeep.",
+            "Your boat is probably right behind your house, and that's where we'll work on it. We do washes, Full Details, compounding, wax and ceramic coating in Lighthouse Point, on the lift or in the water.",
+            "You don't have to wait around for us. Give us a way to the dock, and look at the photos when we're done.",
         ],
-        "services_lead": "Lighthouse Point boats vary from sport-fishing craft to larger yachts, so surface area and condition guide every recommendation.",
-        "services_heading": "Attention at every level.",
-        "process_lead": "Planning the Lighthouse Point job in advance helps the crew account for dock access, upper structures and the exact finish work involved.",
-        "process_heading": "Access through aftercare.",
-        "services": [
-            ("Captain's Wash", "A dedicated exterior wash removes accumulated salt and traffic from a Lighthouse Point boat between larger services."),
-            ("Full Detail", "From hatch lips to hardtops, the crew works through the high-touch and easily missed surfaces that define a complete detail."),
-            ("Wax Protection", "Properly prepared gelcoat is finished with machine-applied wax for renewed shine and straightforward protection."),
-            ("Compound + Polish", "We scale the correction process to the vessel's oxidation, surface area and reachable sections."),
-            ("Ceramic Coating", "A boat-specific preparation plan supports ceramic coverage across the selected exterior surfaces."),
-            ("Membership Plans", "Recurring dockside care gives Lighthouse Point owners a consistent wash rhythm and proof after each completed visit."),
+        "local_heading": "White spots after you rinse?",
+        "local_body": [
+            "With 18 miles of waterways in Lighthouse Point, a lot of boats live a few steps from a garden hose. Hosing yours off gets rid of the salt. But if it dries in the sun, the minerals in the hose water stay behind, and those are the white spots you see on dark gelcoat and glass.",
+            "The fix is boring: dry the boat. We dry by hand after every wash. If the spots have already baked on, they may need a spot remover or a polish.",
         ],
-        "steps": [
-            ("Outline the Lighthouse Point boat.", "Length, make, berth details and representative photos establish the starting condition."),
-            ("Account for every surface.", "We consider decks, towers, hardtops and finish defects when forming the recommended service."),
-            ("Set dockside logistics.", "Access is confirmed with the owner before equipment and crew arrive at the boat."),
-            ("Follow the care history.", "Portal records make it easier to review finished visits and plan the vessel's next round of attention."),
+        "local_notes": [
+            ("If you rinse it yourself", "Do it in the shade or late in the day, and dry the glass and any dark gelcoat before the sun does."),
+            ("At the Yacht Club", "If you keep the boat at Lighthouse Point Yacht Club, ask the dock office how they want outside crews to check in, and pass it on to us."),
         ],
-        "cta_title": "Build care around your Lighthouse Point boat.",
-        "cta_body": "Send its size, dockage and current condition. We will account for the full surface area before quoting the work.",
+        "faqs": [
+            ("Can you get white water spots off the hull?", "Usually. Fresh ones come off with a spot remover. Older ones can etch into the surface and need polishing."),
+            ("Can you come on a set schedule?", "Yes. That's what a membership is: every week, every two weeks or every month, with photos after each visit."),
+            ("Do you need me home to let you in?", "No. A side gate and a hose we can use are enough. Send any codes ahead of time."),
+        ],
+        "cta_title": "Tell us what's on the dock.",
+        "cta_body": "Send the length, the make and how you get to the water from the street. The quote is free.",
     },
     "fort-lauderdale": {
         "city": "Fort Lauderdale",
@@ -322,40 +282,30 @@ CITY_DATA = {
     "jupiter": {
         "city": "Jupiter",
         "county": "Palm Beach County",
-        "waterways": ["the Jupiter Inlet", "the Loxahatchee River", "the Intracoastal Waterway"],
-        "marinas": ["Loggerhead Marina – Jupiter", "Jupiter Pointe Club & Marina"],
-        "ramps": ["DuBois Park"],
-        "neighborhoods": ["the Jupiter Inlet Lighthouse area", "Jupiter Island", "the Jupiter Sandbar"],
-        "local_note": "Run out the Jupiter Inlet to the Gulf Stream, or up the mangrove-lined Loxahatchee River past the historic red lighthouse; the Sandbar near Cato's Bridge is the weekend gathering spot.",
         "hero_image": "assets/v4/covers.webp",
         "neighbors": ["palm-beach", "stuart"],
         "title": "Mobile Boat Detailing in Jupiter, FL | Propwash Marine",
-        "meta_description": "Mobile boat detailing in Jupiter around the inlet, Loxahatchee River and Intracoastal, with washes, full details and finish protection.",
+        "meta_description": "Boat detailing in Jupiter at your dock, lift, Slip or driveway. We get out the sand, salt and stains, and fix dull gelcoat. Free quotes.",
         "intro": [
-            "We serve Jupiter boats traveling through the Jupiter Inlet, Loxahatchee River and Intracoastal Waterway.",
-            "Mobile detailing is available around Loggerhead Marina – Jupiter, Jupiter Pointe Club & Marina and the DuBois Park launch area.",
-            "We build the work around how the vessel is used, where it stays and what its finish shows on inspection.",
+            "We'll come to your boat in Jupiter and wash it, detail it, or bring back gelcoat that's gone dull. Dock, lift, Slip or driveway all work.",
+            "Send a few photos and tell us where it's kept. You'll get a written price, and photos again when we finish.",
         ],
-        "services_lead": "Jupiter boats move between river, inlet and ocean conditions, making condition-based washing and protection central to the care plan.",
-        "services_heading": "River to inlet ready.",
-        "process_lead": "The Jupiter service process turns a short set of boat details into a planned visit with an accountable finish record.",
-        "process_heading": "Four steps to a ready boat.",
-        "services": [
-            ("Captain's Wash", "A substantial one-time wash clears the residue left by Jupiter outings and restores a cleaner deck-to-hull presentation."),
-            ("Full Detail", "Hardware, hatches, upholstery, compartments, staining and chosen interior spaces are addressed as one coordinated service."),
-            ("Wax Protection", "Once prepared, the finish is machine-waxed to recover shine and support easier ongoing care."),
-            ("Compound + Polish", "We choose the correction sequence from the visible oxidation rather than forcing every Jupiter boat through the same steps."),
-            ("Ceramic Coating", "The ceramic scope pairs suitable surface preparation with the protection level selected for the vessel."),
-            ("Membership Plans", "Recurring Jupiter visits help control salt and staining while keeping service evidence available after every appointment."),
+        "local_heading": "The sandbar comes home with you.",
+        "local_body": [
+            "After an afternoon at the Jupiter sandbar there's sand in the non-skid, the cup holders and the bottom of every compartment. A quick hose-down pushes a lot of it into corners and drains. In a Full Detail we open the hatches and get it out.",
+            "The water changes here too. The Loxahatchee starts fresh, turns brackish, and meets the salt at the Jupiter Inlet. A boat that does all three in one day needs a proper rinse afterward, including the parts you don't see from the dock.",
         ],
-        "steps": [
-            ("Send the Jupiter boat details.", "Length, make, normal location and photos give us the context needed to begin."),
-            ("Choose work from evidence.", "We use the visible condition to propose a wash, full detail, correction, coating or maintenance path."),
-            ("Schedule around local access.", "The agreed marina, park, private dock, lift or driveway instructions shape the arrival plan."),
-            ("Check the work remotely.", "The completed Jupiter visit is supported by images and service records in the Owner Portal."),
+        "local_notes": [
+            ("Before you leave the sandbar", "Keep a bucket of water by the ladder and have everyone dip their feet. It saves your non-skid and your drains."),
+            ("On a trailer", "If you launch at Burt Reynolds Park, we can meet the boat at your house afterward. Leave the hatches and drains where we can get to them."),
         ],
-        "cta_title": "Keep your Jupiter boat ready to run.",
-        "cta_body": "Send a few useful photos and the vessel's location. We will come back with the care level that fits its condition.",
+        "faqs": [
+            ("Do you clean inside the compartments?", "Yes, as part of a Full Detail. Take out anything you don't want moved or wet, and we'll do the rest."),
+            ("Do you go to Tequesta and Juno Beach?", "Yes. Both are between Stuart and Fort Lauderdale, which is the stretch we cover."),
+            ("My gelcoat looks dull even after a wash. Why?", "It's probably oxidized. Washing can't fix that, and wax only hides it for a while. It needs a compound and polish, then something on top to protect it."),
+        ],
+        "cta_title": "Where's the boat in Jupiter?",
+        "cta_body": "Send the address or marina, the length and the make. Photos of the deck and the hull side are the most useful. The quote is free.",
     },
     "stuart": {
         "city": "Stuart",
@@ -390,8 +340,7 @@ CITY_DATA = {
 }
 
 # Services and steps are the same in every city, so they are written once here. A city page
-# uses them, plus its own FAQ, when its CITY_DATA entry has a "local_heading". Entries without
-# one still render their older per-city "services" and "steps".
+# uses them plus the local section and FAQ in its CITY_DATA entry.
 CITY_SERVICES = [
     ("Captain's Wash", "One wash, no plan needed. We clean the hull sides, deck, non-skid, glass and rails, rinse off the salt and dry it by hand."),
     ("Full Detail", "The wash, plus everything a wash skips: rust spots, stainless, mild stains, hatch lips, compartments, seats and interior. Start here if the boat has been sitting."),
@@ -461,24 +410,20 @@ def render_tokens(template: str, values: dict[str, str]) -> str:
 
 def render_city_page(slug: str, data: dict, shared_styles: str) -> str:
     city = data["city"]
-    rewritten = "local_heading" in data
-    services = CITY_SERVICES if rewritten else data["services"]
-    steps = CITY_STEPS if rewritten else data["steps"]
     canonical_url = f"{BASE_URL}/boat-detailing-{slug}/"
     intro_html = "".join(f"<p>{escape(sentence)}</p>" for sentence in data["intro"] if sentence)
+
     def service_name(name: str) -> str:
-        if not rewritten:
-            return escape(name)
         href = "/membership/" if name == "Membership Plans" else "/services/"
         return f'<a href="{href}">{escape(name)}</a>'
 
     services_html = "".join(
         f'<article class="pw-cityservice"><span>{number:02d}</span><h3>{service_name(name)}</h3><p>{escape(description)}</p></article>'
-        for number, (name, description) in enumerate(services, 1)
+        for number, (name, description) in enumerate(CITY_SERVICES, 1)
     )
     steps_html = "".join(
         f'<article class="pw-citystep"><span>{number:02d}</span><h3>{escape(name)}</h3><p>{escape(description)}</p></article>'
-        for number, (name, description) in enumerate(steps, 1)
+        for number, (name, description) in enumerate(CITY_STEPS, 1)
     )
     if len(data["neighbors"]) != 2:
         raise RuntimeError(f"{slug} must define exactly two verified neighboring city slugs")
@@ -488,60 +433,34 @@ def render_city_page(slug: str, data: dict, shared_styles: str) -> str:
         for neighbor_slug, neighbor_city in ((item, city_names[item]) for item in data["neighbors"])
     )
 
-    # The local-work block is intentionally absent when no verified marina or
-    # ramp is supplied. Optional facts render only when their CITY_DATA field is set.
-    local_block = ""
-    if rewritten:
-        body_html = "".join(f"<p>{escape(paragraph)}</p>" for paragraph in data["local_body"])
-        note_items = "".join(
-            f"<div><h3>{escape(name)}</h3><p>{escape(text)}</p></div>" for name, text in data["local_notes"]
-        )
-        local_block = (
-            f'<section class="pw-citylocal pw-citystory pw-section pw-wrap"><div><div class="pw-kicker pw-eyebrow pw-muted">Boats in {escape(city)}</div>'
-            f'<h2>{escape(data["local_heading"])}</h2>{body_html}</div>'
-            f'<div class="pw-citynotes">{note_items}</div></section>'
-        )
-    elif data["marinas"] or data["ramps"]:
-        optional_notes = []
-        if data["local_note"]:
-            optional_notes.append(data["local_note"])
-        if data["neighborhoods"]:
-            optional_notes.append("We also serve boats around " + ", ".join(data["neighborhoods"]) + ".")
-        notes_html = "".join(f"<p>{escape(note)}</p>" for note in optional_notes)
-        location_groups = []
-        if data["marinas"]:
-            marina_items = "".join(f"<li>{escape(marina)}</li>" for marina in data["marinas"])
-            location_groups.append(f'<div><h3>Marinas</h3><ul>{marina_items}</ul></div>')
-        if data["ramps"]:
-            ramp_items = "".join(f"<li>{escape(ramp)}</li>" for ramp in data["ramps"])
-            location_groups.append(f'<div><h3>Ramps &amp; launch areas</h3><ul>{ramp_items}</ul></div>')
-        local_block = (
-            f'<section class="pw-citylocal pw-section pw-wrap"><div><div class="pw-kicker pw-eyebrow pw-muted">Local access</div>'
-            f'<h2>Where we work<br> in {escape(city)}.</h2>{notes_html}</div>'
-            f'<div class="pw-citylocallists">{"".join(location_groups)}</div></section>'
-        )
+    body_html = "".join(f"<p>{escape(paragraph)}</p>" for paragraph in data["local_body"])
+    note_items = "".join(
+        f"<div><h3>{escape(name)}</h3><p>{escape(text)}</p></div>" for name, text in data["local_notes"]
+    )
+    local_block = (
+        f'<section class="pw-citylocal pw-citystory pw-section pw-wrap"><div><div class="pw-kicker pw-eyebrow pw-muted">Boats in {escape(city)}</div>'
+        f'<h2>{escape(data["local_heading"])}</h2>{body_html}</div>'
+        f'<div class="pw-citynotes">{note_items}</div></section>'
+    )
 
-    faq_block = ""
-    faq_schema = ""
-    if rewritten:
-        faqs = [*data["faqs"], *CITY_SHARED_FAQS]
-        faq_items = "".join(
-            f'<details class="pw-cityfaqitem"><summary>{escape(question)}</summary><p>{escape(answer)}</p></details>'
+    faqs = [*data["faqs"], *CITY_SHARED_FAQS]
+    faq_items = "".join(
+        f'<details class="pw-cityfaqitem"><summary>{escape(question)}</summary><p>{escape(answer)}</p></details>'
+        for question, answer in faqs
+    )
+    faq_block = (
+        '<section class="pw-cityfaq pw-section pw-wrap"><div><div class="pw-kicker pw-eyebrow pw-muted">Good to know</div>'
+        f'<h2>Questions from<br> boat owners.</h2></div><div>{faq_items}</div></section>'
+    )
+    faq_data = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": question, "acceptedAnswer": {"@type": "Answer", "text": answer}}
             for question, answer in faqs
-        )
-        faq_block = (
-            '<section class="pw-cityfaq pw-section pw-wrap"><div><div class="pw-kicker pw-eyebrow pw-muted">Good to know</div>'
-            f'<h2>Questions from<br> boat owners.</h2></div><div>{faq_items}</div></section>'
-        )
-        faq_data = {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-                {"@type": "Question", "name": question, "acceptedAnswer": {"@type": "Answer", "text": answer}}
-                for question, answer in faqs
-            ],
-        }
-        faq_schema = f'<script type="application/ld+json">{json.dumps(faq_data, separators=(",", ":"))}</script>\n'
+        ],
+    }
+    faq_schema = f'<script type="application/ld+json">{json.dumps(faq_data, separators=(",", ":"))}</script>\n'
 
     business_schema = {
         "@context": "https://schema.org",
@@ -576,18 +495,7 @@ def render_city_page(slug: str, data: dict, shared_styles: str) -> str:
             "LOCAL_BLOCK": local_block,
             "FAQ_BLOCK": faq_block,
             "FAQ_SCHEMA": faq_schema,
-            "HERO_ACTIONS": (
-                '<a class="pw-cta" href="/#pw-quote">Get a free quote <span class="pw-arrow" aria-hidden="true"></span></a>'
-                '<a class="pw-cta pw-outline" href="tel:+15612918554">Call (561) 291-8554</a>'
-                if rewritten else
-                '<a class="pw-cta" href="/#pw-quote">Tell us the boat <span class="pw-arrow" aria-hidden="true"></span></a>'
-                '<a class="pw-cta pw-outline" href="/#pw-services">View services</a>'
-            ),
-            "SERVICES_LEAD": escape(data.get("services_lead", "Not sure which one you need? Send photos and we'll tell you. Every job is quoted for your boat.")),
-            "SERVICES_HEADING": escape(data.get("services_heading", 'What we do.')),
             "SERVICES_HTML": services_html,
-            "PROCESS_LEAD": escape(data.get("process_lead", 'You know the price before we start, and you see the work when we finish.')),
-            "PROCESS_HEADING": escape(data.get("process_heading", 'How it works.')),
             "STEPS_HTML": steps_html,
             "NEIGHBOR_LINKS": neighbor_links,
             "CTA_TITLE": escape(data["cta_title"]),

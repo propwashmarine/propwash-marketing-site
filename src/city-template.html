@@ -34,11 +34,6 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
 #pw-redesign-v3 .pw-cityintro p{font-size:15px;line-height:1.72;color:#D5E0EB}
 #pw-redesign-v3 .pw-cityheroactions{display:flex;gap:14px;flex-wrap:wrap;margin-top:31px}
 #pw-redesign-v3 .pw-citylocal{background:#10243B;border-bottom:1px solid var(--pw-line);display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
-#pw-redesign-v3 .pw-citylocallists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
-#pw-redesign-v3 .pw-citylocallists>div:only-child{grid-column:1/-1}
-#pw-redesign-v3 .pw-citylocallists h3{font-size:15px;letter-spacing:.08em;color:#D9E4EF;margin:0 0 15px}
-#pw-redesign-v3 .pw-citylocal ul{list-style:none;padding:0;margin:0;border-top:1px solid #425268}
-#pw-redesign-v3 .pw-citylocal li{padding:18px 0;border-bottom:1px solid #425268;font:400 23px/1.2 Oswald,Arial,sans-serif;text-transform:uppercase}
 #pw-redesign-v3 .pw-citylocal p{font-size:13px;line-height:1.8;color:#B9C7D5;margin-top:18px}
 #pw-redesign-v3 .pw-citystory p{font-size:15px;line-height:1.75;color:#D5E0EB}
 #pw-redesign-v3 .pw-citynotes{border-top:1px solid #425268}
@@ -116,16 +111,16 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
         <div class="pw-kicker pw-eyebrow">Mobile service / {{COUNTY}}</div>
         <h1>Boat Detailing in {{CITY}}, FL</h1>
         <div class="pw-cityintro">{{INTRO_HTML}}</div>
-        <div class="pw-cityheroactions">{{HERO_ACTIONS}}</div>
+        <div class="pw-cityheroactions"><a class="pw-cta" href="/#pw-quote">Get a free quote <span class="pw-arrow" aria-hidden="true"></span></a><a class="pw-cta pw-outline" href="tel:+15612918554">Call (561) 291-8554</a></div>
       </div>
     </section>
 {{LOCAL_BLOCK}}
     <section class="pw-cityservices pw-section pw-wrap">
-      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">Boat detailing services</div><h2>{{SERVICES_HEADING}}</h2></div><p>{{SERVICES_LEAD}}</p></div>
+      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">Boat detailing services</div><h2>What we do.</h2></div><p>Not sure which one you need? Send photos and we'll tell you. Every job is quoted for your boat.</p></div>
       <div class="pw-cityservicegrid">{{SERVICES_HTML}}</div>
     </section>
     <section class="pw-cityprocess pw-section pw-wrap">
-      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">What to expect</div><h2>{{PROCESS_HEADING}}</h2></div><p>{{PROCESS_LEAD}}</p></div>
+      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">What to expect</div><h2>How it works.</h2></div><p>You know the price before we start, and you see the work when we finish.</p></div>
       <div class="pw-citysteps">{{STEPS_HTML}}</div>
     </section>
 {{FAQ_BLOCK}}    <nav class="pw-cityneighbors pw-wrap" aria-label="Nearby service areas"><span class="pw-eyebrow">Nearby service areas</span><div class="pw-cityneighborlinks">{{NEIGHBOR_LINKS}}</div></nav>
