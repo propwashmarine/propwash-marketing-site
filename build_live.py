@@ -992,7 +992,6 @@ def render_services_page(shared_styles: str) -> str:
         ("Ceramic Coating", "A longer-lasting ceramic layer over corrected gelcoat for serious gloss, easier washing and months of protection. Prep is matched to the boat — we never coat over oxidation or wax."),
         ("Teak Care", "Cleaning, brightening and finishing for teak decks and accents so the wood stays protected and warm instead of graying out."),
         ("Interior Deep Cleaning", "Seats, headliners, compartments, coolers and cabin surfaces cleaned and conditioned, with attention to the spots that trap moisture and odor."),
-        ("Hull Cleaning Coordination", "We coordinate in-water hull and running-gear cleaning with trusted divers, so the bottom is handled alongside the topside work."),
         ("Trip Ready Prep", "Before a trip we get the boat show-ready — exterior wiped down, glass cleared, canvas handled and cabin set — so you step on and go."),
     ]
     steps = [
@@ -1112,7 +1111,6 @@ def render_faq_page(shared_styles: str) -> str:
         ("Wax or ceramic — which do I need?", "It depends on the boat's condition and how long you want the protection to last. Wax is a great refresh on a finish that's already in shape; ceramic lasts far longer but needs corrected gelcoat first. We never coat over oxidation or wax."),
         ("How often should I schedule a wash?", "It comes down to how much the boat is used and whether it's covered or in the open. Weekly, bi-weekly and monthly are all common — we'll recommend a cadence and you set the schedule."),
         ("Do you work on boats over 50 feet?", "Yes. Larger boats and yachts are quoted for the added surface area and time, but they're well within what we handle."),
-        ("Do you offer hull or bottom cleaning?", "We coordinate in-water hull and running-gear cleaning with trusted divers, so the bottom can be handled alongside the topside work."),
         ("What happens if it rains?", "We'll reschedule to the next good window — no charge for weather. Recurring plans build this in, so a rained-out visit just shifts."),
         ("How do memberships work?", "Memberships put recurring work on a simple plan at member rates — Silver keeps it clean, Gold keeps it maintained, and Platinum manages the boat for you. Every plan is quoted to your boat. See the membership page for details."),
     ]
