@@ -514,6 +514,19 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
 #pw-redesign-v3 .pw-citylocal ul{list-style:none;padding:0;margin:0;border-top:1px solid #425268}
 #pw-redesign-v3 .pw-citylocal li{padding:18px 0;border-bottom:1px solid #425268;font:400 23px/1.2 Oswald,Arial,sans-serif;text-transform:uppercase}
 #pw-redesign-v3 .pw-citylocal p{font-size:13px;line-height:1.8;color:#B9C7D5;margin-top:18px}
+#pw-redesign-v3 .pw-citystory p{font-size:15px;line-height:1.75;color:#D5E0EB}
+#pw-redesign-v3 .pw-citynotes{border-top:1px solid #425268}
+#pw-redesign-v3 .pw-citynotes>div{padding:22px 0;border-bottom:1px solid #425268}
+#pw-redesign-v3 .pw-citynotes h3{font-size:22px}
+#pw-redesign-v3 .pw-citynotes p{margin-top:8px}
+#pw-redesign-v3 .pw-cityfaq{background:#0A1A2F;display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+#pw-redesign-v3 .pw-cityfaqitem{border-bottom:1px solid #425268}
+#pw-redesign-v3 .pw-cityfaqitem:first-child{border-top:1px solid #425268}
+#pw-redesign-v3 .pw-cityfaqitem summary{list-style:none;cursor:pointer;padding:20px 0;display:flex;justify-content:space-between;gap:22px;align-items:center;font:400 20px/1.3 Oswald,Arial,sans-serif;text-transform:uppercase;color:#F4F8FC}
+#pw-redesign-v3 .pw-cityfaqitem summary::-webkit-details-marker{display:none}
+#pw-redesign-v3 .pw-cityfaqitem summary:after{content:'+';font:400 26px/1 Oswald,Arial,sans-serif;color:#70B8FF;flex:none}
+#pw-redesign-v3 .pw-cityfaqitem[open] summary:after{content:'\2013'}
+#pw-redesign-v3 .pw-cityfaqitem p{margin:0 0 22px;font-size:15px;line-height:1.75;color:#C3D0DE}
 #pw-redesign-v3 .pw-cityservices{background:#E8EFF6;color:#0A1A2F}
 #pw-redesign-v3 .pw-cityservices .pw-muted{color:#52657A}
 #pw-redesign-v3 .pw-cityservices .pw-sectionhead>p{max-width:500px;color:#40546A;line-height:1.8}
@@ -521,14 +534,16 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
 #pw-redesign-v3 .pw-cityservice{padding:28px 25px 31px;border-right:1px solid #AEBFD0;border-bottom:1px solid #AEBFD0;min-height:205px}
 #pw-redesign-v3 .pw-cityservice span{display:block;font-size:10px;color:#5E7287;letter-spacing:.12em;margin-bottom:31px}
 #pw-redesign-v3 .pw-cityservice h3{font-size:23px;margin-bottom:12px}
-#pw-redesign-v3 .pw-cityservice p{font-size:12px;line-height:1.75;color:#40546A}
+#pw-redesign-v3 .pw-cityservice h3 a{border-bottom:1px solid #AEBFD0}
+#pw-redesign-v3 .pw-cityservice h3 a:hover{border-color:#0969C5;color:#0969C5}
+#pw-redesign-v3 .pw-cityservice p{font-size:14px;line-height:1.75;color:#40546A}
 #pw-redesign-v3 .pw-cityprocess{background:#0D2035}
 #pw-redesign-v3 .pw-cityprocess .pw-sectionhead>p{max-width:490px;line-height:1.8}
 #pw-redesign-v3 .pw-citysteps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid #425268;border-left:1px solid #425268}
 #pw-redesign-v3 .pw-citystep{padding:30px 23px 33px;border-right:1px solid #425268;border-bottom:1px solid #425268;min-height:265px}
 #pw-redesign-v3 .pw-citystep>span{font:400 38px/1 Oswald,Arial,sans-serif;color:#7590AB}
 #pw-redesign-v3 .pw-citystep h3{font-size:19px;margin:31px 0 12px}
-#pw-redesign-v3 .pw-citystep p{font-size:12px;line-height:1.8;color:#AFBDCD}
+#pw-redesign-v3 .pw-citystep p{font-size:14px;line-height:1.8;color:#AFBDCD}
 #pw-redesign-v3 .pw-cityneighbors{display:flex;justify-content:space-between;gap:25px;align-items:center;padding-top:27px;padding-bottom:27px;border-top:1px solid #425268;background:#10243B}
 #pw-redesign-v3 .pw-cityneighborlinks{display:flex;gap:12px;flex-wrap:wrap}
 #pw-redesign-v3 .pw-cityneighborlinks a{border:1px solid #52667B;padding:12px 15px;font-size:11px}
@@ -540,7 +555,7 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
 #pw-redesign-v3 .pw-citycontact a:first-child{font:400 31px/1 Oswald,Arial,sans-serif;color:#F4F8FC}
 #pw-redesign-v3 .pw-cityfooter .pw-logo{min-width:0}
 #pw-redesign-v3 .pw-cityfooter .pw-wordmark img{width:128px;height:auto;object-fit:contain}
-@container(max-width:800px){#pw-redesign-v3 .pw-citynav .pw-navlinks{display:none}#pw-redesign-v3 .pw-cityhero{min-height:620px}#pw-redesign-v3 .pw-cityservicegrid{grid-template-columns:repeat(2,1fr)}#pw-redesign-v3 .pw-citysteps{grid-template-columns:repeat(2,1fr)}#pw-redesign-v3 .pw-citylocal,#pw-redesign-v3 .pw-citycta{grid-template-columns:1fr}#pw-redesign-v3 .pw-cityneighbors{align-items:flex-start;flex-direction:column}}
+@container(max-width:800px){#pw-redesign-v3 .pw-citynav .pw-navlinks{display:none}#pw-redesign-v3 .pw-cityhero{min-height:620px}#pw-redesign-v3 .pw-cityservicegrid{grid-template-columns:repeat(2,1fr)}#pw-redesign-v3 .pw-citysteps{grid-template-columns:repeat(2,1fr)}#pw-redesign-v3 .pw-citylocal,#pw-redesign-v3 .pw-cityfaq,#pw-redesign-v3 .pw-citycta{grid-template-columns:1fr}#pw-redesign-v3 .pw-cityfaq{gap:29px}#pw-redesign-v3 .pw-cityneighbors{align-items:flex-start;flex-direction:column}}
 @container(max-width:520px){#pw-redesign-v3 .pw-nav{min-height:79px}#pw-redesign-v3 .pw-navright .pw-login{display:none}#pw-redesign-v3 .pw-cityhero{min-height:570px}#pw-redesign-v3 .pw-cityherobody{padding-top:82px;padding-bottom:55px}#pw-redesign-v3 .pw-cityhero h1{font-size:50px}#pw-redesign-v3 .pw-cityservicegrid,#pw-redesign-v3 .pw-citysteps,#pw-redesign-v3 .pw-citylocallists{grid-template-columns:1fr}#pw-redesign-v3 .pw-citylocallists>div:only-child{grid-column:auto}#pw-redesign-v3 .pw-cityservice,#pw-redesign-v3 .pw-citystep{min-height:0}#pw-redesign-v3 .pw-sectionhead{align-items:start;flex-direction:column}#pw-redesign-v3 .pw-cityneighborlinks{display:grid;width:100%}#pw-redesign-v3 .pw-footertop{grid-template-columns:1fr}}
 @container(max-width:520px){
  #pw-redesign-v3 .pw-cityherobody{display:grid;align-content:end;row-gap:0;padding-top:48px;padding-bottom:42px}
@@ -580,16 +595,16 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
     </section>
 <section class="pw-citylocal pw-section pw-wrap"><div><div class="pw-kicker pw-eyebrow pw-muted">Local access</div><h2>Where we work<br> in Jupiter.</h2><p>Run out the Jupiter Inlet to the Gulf Stream, or up the mangrove-lined Loxahatchee River past the historic red lighthouse; the Sandbar near Cato&#x27;s Bridge is the weekend gathering spot.</p><p>We also serve boats around the Jupiter Inlet Lighthouse area, Jupiter Island, the Jupiter Sandbar.</p></div><div class="pw-citylocallists"><div><h3>Marinas</h3><ul><li>Loggerhead Marina – Jupiter</li><li>Jupiter Pointe Club &amp; Marina</li></ul></div><div><h3>Ramps &amp; launch areas</h3><ul><li>DuBois Park</li></ul></div></div></section>
     <section class="pw-cityservices pw-section pw-wrap">
-      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">Services for Jupiter</div><h2>River to inlet ready.</h2></div><p>Jupiter boats move between river, inlet and ocean conditions, making condition-based washing and protection central to the care plan.</p></div>
+      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">Boat detailing services</div><h2>River to inlet ready.</h2></div><p>Jupiter boats move between river, inlet and ocean conditions, making condition-based washing and protection central to the care plan.</p></div>
       <div class="pw-cityservicegrid"><article class="pw-cityservice"><span>01</span><h3>Captain&#x27;s Wash</h3><p>A substantial one-time wash clears the residue left by Jupiter outings and restores a cleaner deck-to-hull presentation.</p></article><article class="pw-cityservice"><span>02</span><h3>Full Detail</h3><p>Hardware, hatches, upholstery, compartments, staining and chosen interior spaces are addressed as one coordinated service.</p></article><article class="pw-cityservice"><span>03</span><h3>Wax Protection</h3><p>Once prepared, the finish is machine-waxed to recover shine and support easier ongoing care.</p></article><article class="pw-cityservice"><span>04</span><h3>Compound + Polish</h3><p>We choose the correction sequence from the visible oxidation rather than forcing every Jupiter boat through the same steps.</p></article><article class="pw-cityservice"><span>05</span><h3>Ceramic Coating</h3><p>The ceramic scope pairs suitable surface preparation with the protection level selected for the vessel.</p></article><article class="pw-cityservice"><span>06</span><h3>Membership Plans</h3><p>Recurring Jupiter visits help control salt and staining while keeping service evidence available after every appointment.</p></article></div>
     </section>
     <section class="pw-cityprocess pw-section pw-wrap">
-      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">A clear dockside process</div><h2>Four steps to a ready boat.</h2></div><p>The Jupiter service process turns a short set of boat details into a planned visit with an accountable finish record.</p></div>
+      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">What to expect</div><h2>Four steps to a ready boat.</h2></div><p>The Jupiter service process turns a short set of boat details into a planned visit with an accountable finish record.</p></div>
       <div class="pw-citysteps"><article class="pw-citystep"><span>01</span><h3>Send the Jupiter boat details.</h3><p>Length, make, normal location and photos give us the context needed to begin.</p></article><article class="pw-citystep"><span>02</span><h3>Choose work from evidence.</h3><p>We use the visible condition to propose a wash, full detail, correction, coating or maintenance path.</p></article><article class="pw-citystep"><span>03</span><h3>Schedule around local access.</h3><p>The agreed marina, park, private dock, lift or driveway instructions shape the arrival plan.</p></article><article class="pw-citystep"><span>04</span><h3>Check the work remotely.</h3><p>The completed Jupiter visit is supported by images and service records in the Owner Portal.</p></article></div>
     </section>
     <nav class="pw-cityneighbors pw-wrap" aria-label="Nearby service areas"><span class="pw-eyebrow">Nearby service areas</span><div class="pw-cityneighborlinks"><a href="/boat-detailing-palm-beach/">Boat detailing in Palm Beach</a><a href="/boat-detailing-stuart/">Boat detailing in Stuart</a></div></nav>
     <section class="pw-citycta pw-wrap">
-      <div><div class="pw-kicker pw-eyebrow pw-muted">A quote built for the boat</div><h2>Keep your Jupiter boat ready to run.</h2><p>Send a few useful photos and the vessel&#x27;s location. We will come back with the care level that fits its condition.</p><a class="pw-cta" href="/#pw-quote">Request a quote <span class="pw-arrow" aria-hidden="true"></span></a></div>
+      <div><div class="pw-kicker pw-eyebrow pw-muted">Free quote</div><h2>Keep your Jupiter boat ready to run.</h2><p>Send a few useful photos and the vessel&#x27;s location. We will come back with the care level that fits its condition.</p><a class="pw-cta" href="/#pw-quote">Request a quote <span class="pw-arrow" aria-hidden="true"></span></a></div>
       <div class="pw-citycontact"><span class="pw-eyebrow">Meet us dockside</span><a href="tel:+15612918554">(561) 291-8554</a><a href="mailto:info@propwashmarine.com">info@propwashmarine.com</a><a href="https://instagram.com/propwashmarine" target="_blank" rel="noopener">@propwashmarine</a></div>
     </section>
   </main>
