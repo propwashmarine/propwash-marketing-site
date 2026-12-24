@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build "Recent work" project pages and blog posts from content/ files.
+"""Build "Recent work" project pages, blog posts and the app pages from content/ files.
 
 Runs on its own (no media drive needed) and is also called at the end of
 build_live.py so a full rebuild keeps these pages.
@@ -8,10 +8,13 @@ Sources
   content/work/<slug>.json   one finished job (written by the WAKE Portfolio builder)
   content/blog/<slug>.md     one article (written by the WAKE Blog writer)
   assets/work/<slug>/...     photos for a job (already resized, committed)
+  content/app.json           the App Store link, empty until the app is released
+  src/app-*.html             the app page and the "not out yet" page
 
 Outputs
   work/index.html, work/<slug>/index.html
   blog/index.html, blog/<slug>/index.html
+  app/index.html, app/download/index.html
   a "Recent work" strip in each matching city page and in the gallery page
   sitemap.xml entries for every page above
 
@@ -32,6 +35,7 @@ BASE_URL = "https://propwashmarine.com"
 SHELL = ROOT / "gallery" / "index.html"
 WORK_SRC = ROOT / "content" / "work"
 BLOG_SRC = ROOT / "content" / "blog"
+APP_SRC = ROOT / "content" / "app.json"
 CITY_NAMES = {
     "boca-raton": "Boca Raton", "delray-beach": "Delray Beach", "deerfield-beach": "Deerfield Beach",
     "pompano-beach": "Pompano Beach", "lighthouse-point": "Lighthouse Point",
@@ -293,6 +297,45 @@ def render_blog_index(posts: list[dict], fallback_image: str) -> str:
                       schemas=[breadcrumb(("Home", f"{BASE_URL}/"), ("Blog", url))], main=main)
 
 
+def app_store_url() -> str:
+    url = json.loads(APP_SRC.read_text())["app_store_url"].strip()
+    if url and not url.startswith("https://apps.apple.com/"):
+        raise SystemExit(f"{APP_SRC.name}: app_store_url must start with https://apps.apple.com/")
+    return url
+
+
+def app_template(name: str, released: bool) -> str:
+    """Read a template and keep only the parts for this stage: {{#before}}...{{/before}} or {{#released}}...{{/released}}."""
+    text = (ROOT / "src" / f"app-{name}.html").read_text()
+    keep, drop = ("released", "before") if released else ("before", "released")
+    text = re.sub(r"\{\{#%s\}\}.*?\{\{/%s\}\}\n?" % (drop, drop), "", text, flags=re.S)
+    return re.sub(r"\{\{[#/]%s\}\}\n?" % keep, "", text)
+
+
+def with_head(page: str, extra: str) -> str:
+    return page.replace("</head>", extra + "</head>", 1)
+
+
+def render_app(store_url: str) -> str:
+    url = f"{BASE_URL}/app/"
+    main = app_template("page", bool(store_url)).replace("{{DOWNLOAD_URL}}", esc(store_url or "/app/download/"))
+    page = shell_page(1, title="The Propwash App for iPhone and iPad | Propwash Marine Detailing",
+                      description="See your boat's visits, photos and service history, check wind, seas and tides, and message our crew. The Propwash app for iPhone and iPad.",
+                      canonical=url, image=f"{BASE_URL}/assets/app/app-banner.jpg", og_type="website",
+                      schemas=[breadcrumb(("Home", f"{BASE_URL}/"), ("The Propwash app", url))], main=main)
+    return with_head(page, f"<style>{(ROOT / 'src' / 'app.css').read_text()}</style>\n")
+
+
+def render_app_download(store_url: str) -> str:
+    page = shell_page(2, title="Get the Propwash App | Propwash Marine Detailing",
+                      description="The Propwash app for iPhone and iPad." if store_url else "The Propwash app isn't out yet. Leave your email and we'll tell you when it is.",
+                      canonical=f"{BASE_URL}/app/download/", image=f"{BASE_URL}/assets/app/app-banner.jpg", og_type="website",
+                      schemas=[], main=app_template("download", bool(store_url)).replace("{{DOWNLOAD_URL}}", esc(store_url)))
+    # Once the app is out, links people already have go straight to the App Store.
+    forward = f'<meta http-equiv="refresh" content="0;url={esc(store_url)}">\n' if store_url else ""
+    return with_head(page, f"<meta name=\"robots\" content=\"noindex\">\n{forward}<style>{(ROOT / 'src' / 'app.css').read_text()}</style>\n")
+
+
 def strip_html(jobs: list[dict], prefix: str, heading: str) -> str:
     cards = "".join(work_card(j, prefix) for j in jobs[:3])
     return (f'{MARK_START}<section class="pw-recentwork pw-section pw-wrap"><div class="pw-sectionhead"><div>'
@@ -313,7 +356,7 @@ def inject_strip(page_path: Path, block: str) -> None:
 def update_sitemap(urls: list[str]) -> None:
     path = ROOT / "sitemap.xml"
     text = path.read_text()
-    text = re.sub(r"\s*<url><loc>https://propwashmarine\.com/(work|blog)/[^<]*</loc>.*?</url>", "", text)
+    text = re.sub(r"\s*<url><loc>https://propwashmarine\.com/(work|blog|app)/[^<]*</loc>.*?</url>", "", text)
     entries = "".join(f"\n  <url><loc>{u}</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>" for u in urls)
     path.write_text(text.replace("\n</urlset>", entries + "\n</urlset>", 1))
 
@@ -342,6 +385,10 @@ def main(check: bool = False) -> None:
     if posts:
         write(ROOT / "blog" / "index.html", render_blog_index(posts, fallback), check)
         urls.insert(0, f"{BASE_URL}/blog/")
+    store_url = app_store_url()
+    write(ROOT / "app" / "index.html", render_app(store_url), check)
+    write(ROOT / "app" / "download" / "index.html", render_app_download(store_url), check)
+    urls.append(f"{BASE_URL}/app/")
     if check:
         print(f"{len(jobs)} job page(s), {len(posts)} post(s) valid")
         return
@@ -354,7 +401,7 @@ def main(check: bool = False) -> None:
     if gallery.exists():
         inject_strip(gallery, strip_html(jobs, "../", "Recent jobs, start to finish.") if jobs else "")
     update_sitemap(urls)
-    print(f"Built {len(jobs)} work page(s) and {len(posts)} blog post(s)")
+    print(f"Built {len(jobs)} work page(s), {len(posts)} blog post(s) and the app pages ({'released' if store_url else 'not released yet'})")
 
 
 if __name__ == "__main__":

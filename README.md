@@ -25,6 +25,14 @@ When the folder is deployed on Netlify, enable form-detection notifications or c
 
 `lead-source.js` loads on every page and remembers the last known origin (tracked link, ad click or referring site) for 90 days. Both forms send it to `netlify/functions/lead-intake.js`, and `netlify/lib/lead-source.js` turns it into the CRM source and a plain label such as "Instagram bio". Tracked short links (`/ig`, `/card`, `/dock?c=CODE` and others) live in `_redirects`.
 
+## App page
+
+`/app/` shows the app and `/app/download/` takes emails until it is released. Both are built by `python3 build_content.py` from `src/app-page.html`, `src/app-download.html` and `src/app.css`. Emails go through `netlify/functions/app-waitlist.js` to the CRM (Leads > App list).
+
+On release day, put the App Store link in `content/app.json` and run `python3 build_content.py`. The buttons then open the App Store, the "not out yet" wording goes away, and `/app/download/` forwards to the App Store. Update the app line in `llms.txt` too. Apple allows its App Store badge only once the app is available there.
+
+Files under `assets/` are cached for a year, so give a changed picture a new file name.
+
 ## Rebuilding
 
 Run the builder with the system Python and macOS image tools:
