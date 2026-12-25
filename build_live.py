@@ -1260,11 +1260,12 @@ shutil.copytree(membership_directory, DIST / membership_directory.name)
 shutil.copytree(services_directory, DIST / services_directory.name)
 shutil.copytree(gallery_directory, DIST / gallery_directory.name)
 shutil.copytree(faq_directory, DIST / faq_directory.name)
-for _extra in ("work", "blog", "content"):
+for _extra in ("work", "blog", "app", "content"):
     if (ROOT / _extra).exists():
         shutil.copytree(ROOT / _extra, DIST / _extra)
 if (ROOT / "assets" / "work").exists():
     shutil.copytree(ROOT / "assets" / "work", DIST / "assets" / "work")
+shutil.copytree(ROOT / "assets" / "app", DIST / "assets" / "app")
 print(f"Built {ROOT / 'index.html'} ({len(document.encode()):,} bytes)")
 print(f"Built {len(city_outputs)} city landing page(s): {', '.join(path.name for path in city_outputs)}")
 print(f"Built the membership landing page at {membership_directory}")

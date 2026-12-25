@@ -1,0 +1,60 @@
+
+    <section class="pw-apphero pw-waithero">
+      <div class="pw-appherogrid pw-wrap">
+        <div class="pw-appherocopy">
+          <nav class="pw-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/app/">App</a><span>/</span><span>Download</span></nav>
+{{#released}}
+          <h1>Get the app</h1>
+          <p class="pw-appintro">Taking you to the App Store.</p>
+          <div class="pw-appactions"><a class="pw-cta" href="{{DOWNLOAD_URL}}">Open the App Store <span class="pw-arrow" aria-hidden="true"></span></a></div>
+{{/released}}
+{{#before}}
+          <h1>Not out yet.</h1>
+          <p class="pw-appintro">Our app is with Apple for review, so there&rsquo;s nothing to download today. Leave your email and we&rsquo;ll send you the link when it&rsquo;s on the App Store.</p>
+          <form class="pw-waitform" id="pw-waitform">
+            <label for="pw-wait-email">Your email</label>
+            <div class="pw-waitrow"><input id="pw-wait-email" name="email" type="email" autocomplete="email" maxlength="200" placeholder="you@example.com" required><button class="pw-cta" type="submit">Tell me when it&rsquo;s out</button></div>
+            <span class="pw-waithp" aria-hidden="true"><label for="pw-wait-company">Leave this empty</label><input id="pw-wait-company" name="company" tabindex="-1" autocomplete="off"></span>
+            <p class="pw-waitstatus" role="alert"></p>
+            <p class="pw-waitnote">You&rsquo;ll get one email about the app and nothing else. <a href="/privacy">Privacy Policy</a></p>
+          </form>
+          <p class="pw-waitcustomer">Already a customer? The <a href="https://propwash.base44.app/login" target="_blank" rel="noopener">Owner Portal</a> has your visits, photos, messages and invoices in your browser today.</p>
+{{/before}}
+        </div>
+        <div class="pw-appphones"><img src="../../assets/app/hero-my-slip.webp" width="640" height="1310" alt=""></div>
+      </div>
+    </section>
+{{#before}}
+<script>
+(function(){
+  var form=document.getElementById('pw-waitform');
+  var button=form.querySelector('button');
+  var status=form.querySelector('.pw-waitstatus');
+  var label=button.textContent;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    status.textContent='';
+    button.disabled=true;
+    button.textContent='Sending…';
+    fetch('/.netlify/functions/app-waitlist',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:form.email.value,company:form.company.value,attribution:window.pwLeadSource?window.pwLeadSource():null})
+    }).then(function(res){
+      if(!res.ok)throw new Error('bad status');
+      var done=document.createElement('div');
+      done.className='pw-waitdone';
+      done.tabIndex=-1;
+      done.innerHTML='<h2 style="font-size:28px">You’re on the list.</h2><p>We’ll email you when the app is out.</p>';
+      form.replaceWith(done);
+      done.focus();
+      if(window.gtag)gtag('event','app_waitlist_signup');
+    }).catch(function(){
+      button.disabled=false;
+      button.textContent=label;
+      status.textContent='That didn’t go through. Try again, or text us at (561) 291-8554.';
+    });
+  });
+})();
+</script>
+{{/before}}
