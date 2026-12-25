@@ -559,11 +559,31 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
 #pw-redesign-v3 .pw-appphones img{position:absolute;width:min(300px,54%);border-radius:13.6%/6.65%;box-shadow:0 30px 70px #0008}
 #pw-redesign-v3 .pw-appphones img:first-child{right:0;top:120px}
 #pw-redesign-v3 .pw-appphones img:last-child{left:0;top:50px}
-#pw-redesign-v3 .pw-appchapter{display:grid;grid-template-columns:minmax(250px,.8fr) 2.2fr;gap:56px;align-items:center;border-bottom:1px solid var(--pw-line)}
+#pw-redesign-v3 .pw-appchapter{display:grid;grid-template-columns:.75fr 1.25fr;gap:60px;align-items:center;border-bottom:1px solid var(--pw-line)}
 #pw-redesign-v3 .pw-appchapter:nth-of-type(odd){background:#0B1828}
 #pw-redesign-v3 .pw-appcopy h2{font-size:clamp(34px,4cqw,50px)}
 #pw-redesign-v3 .pw-appcopy p{font-size:15px;line-height:1.8;color:#C5D2E0;margin-top:18px}
-#pw-redesign-v3 .pw-appshots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@container(min-width:1001px){#pw-redesign-v3 .pw-appchapter:nth-of-type(odd){grid-template-columns:1.25fr .75fr}#pw-redesign-v3 .pw-appchapter:nth-of-type(odd) .pw-appscene{order:-1}}
+/* Stacked phones over the Exuma photo. Later images sit in front. */
+#pw-redesign-v3 .pw-appscene{position:relative;overflow:hidden;aspect-ratio:1.12;background:url(/assets/app/exuma.webp) 78% 40%/190% auto}
+#pw-redesign-v3 .pw-appscene img{position:absolute;width:40%;border-radius:13.6%/6.65%;box-shadow:0 18px 50px #000A}
+#pw-redesign-v3 .pw-scene-left .pw-front{left:7%;top:9%;width:43%}
+#pw-redesign-v3 .pw-scene-left .pw-back1{left:33%;top:20%}
+#pw-redesign-v3 .pw-scene-left .pw-back2{left:55%;top:31%;width:38%}
+#pw-redesign-v3 .pw-scene-fan{background-position:12% 80%}
+#pw-redesign-v3 .pw-scene-fan .pw-front{left:28.5%;top:8%;width:43%}
+#pw-redesign-v3 .pw-scene-fan .pw-back1{left:5%;top:23%;width:38%}
+#pw-redesign-v3 .pw-scene-fan .pw-back2{left:57%;top:23%;width:38%}
+#pw-redesign-v3 .pw-appwide{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:40px;background:url(/assets/app/exuma.webp) center/cover;border-bottom:1px solid var(--pw-line)}
+#pw-redesign-v3 .pw-appwide:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,19,33,.94) 0%,rgba(6,19,33,.72) 40%,rgba(6,19,33,.12) 100%)}
+#pw-redesign-v3 .pw-appwidecopy{padding-left:4.5cqw;padding-right:0}
+#pw-redesign-v3 .pw-appwidecopy p{font-size:15px;line-height:1.8;color:#D9E3ED;margin-top:18px;max-width:420px}
+#pw-redesign-v3 .pw-appwidescene{position:relative;aspect-ratio:1.25}
+#pw-redesign-v3 .pw-appwidescene img{position:absolute;border-radius:3.7%/3.1%;box-shadow:0 24px 60px #000A}
+#pw-redesign-v3 .pw-appwidescene .pw-tabback{width:56%;left:38%;top:9%}
+#pw-redesign-v3 .pw-appwidescene .pw-tabfront{width:60%;left:12%;top:20%}
+#pw-redesign-v3 .pw-appwidescene .pw-tabphone{width:25%;left:0;top:42%;border-radius:13.6%/6.65%}
+#pw-redesign-v3 .pw-appshots{display:grid;grid-auto-flow:column;grid-auto-columns:min(270px,64%);gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:18px;margin-bottom:28px;scrollbar-color:#536073 transparent}
 #pw-redesign-v3 .pw-appshots img,#pw-redesign-v3 .pw-appipads img{width:100%}
 #pw-redesign-v3 .pw-appipads{display:grid;grid-auto-flow:column;grid-auto-columns:min(440px,78%);gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:18px;scrollbar-color:#536073 transparent}
 #pw-redesign-v3 .pw-appipads img,#pw-redesign-v3 .pw-appshots img{scroll-snap-align:start}
@@ -575,7 +595,6 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
 #pw-redesign-v3 .pw-appfaq dd a,#pw-redesign-v3 .pw-waitnote a,#pw-redesign-v3 .pw-waitcustomer a{color:#70B8FF;border-bottom:1px solid #70B8FF66}
 #pw-redesign-v3 .pw-applegal{padding-top:22px;padding-bottom:22px;font-size:11px;line-height:1.75;color:#A9B8CA}
 #pw-redesign-v3 .pw-apphero.pw-waithero .pw-appphones{height:560px}
-#pw-redesign-v3 .pw-waithero .pw-appphones img:last-child{left:50%;transform:translateX(-50%);top:70px}
 #pw-redesign-v3 .pw-waitform{margin-top:30px;max-width:500px}
 #pw-redesign-v3 .pw-waitform label{display:block;font-size:12px;color:#CED9E5;margin-bottom:8px}
 #pw-redesign-v3 .pw-waitrow{display:flex;gap:10px}
@@ -596,9 +615,13 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
 #pw-redesign-v3 .pw-appherocopy{padding:48px 0 12px}
 #pw-redesign-v3 .pw-appherocopy h1{font-size:clamp(44px,14cqw,60px)}
 #pw-redesign-v3 .pw-appphones,#pw-redesign-v3 .pw-apphero.pw-waithero .pw-appphones{height:380px}
-#pw-redesign-v3 .pw-appphones img:first-child{top:70px}#pw-redesign-v3 .pw-appphones img:last-child,#pw-redesign-v3 .pw-waithero .pw-appphones img:last-child{top:24px}
+#pw-redesign-v3 .pw-appphones img:first-child{top:70px}#pw-redesign-v3 .pw-appphones img:last-child{top:24px}
 #pw-redesign-v3 .pw-appchapter{gap:24px}
-#pw-redesign-v3 .pw-appshots{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:64%;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;margin-right:-4.9%;padding-bottom:12px;scrollbar-width:none}
+#pw-redesign-v3 .pw-appscene{margin:0 -4.95%;aspect-ratio:.98}
+#pw-redesign-v3 .pw-appwide{grid-template-columns:1fr;gap:26px}
+#pw-redesign-v3 .pw-appwide:before{background:linear-gradient(180deg,rgba(6,19,33,.92) 0%,rgba(6,19,33,.7) 40%,rgba(6,19,33,.12) 100%)}
+#pw-redesign-v3 .pw-appwidecopy{padding-top:44px;padding-right:4.5%}
+#pw-redesign-v3 .pw-appshots,#pw-redesign-v3 .pw-appipads{margin-right:-4.95%;gap:12px}
 #pw-redesign-v3 .pw-appfaq h2{margin-bottom:26px}
 }
 @container(max-width:430px){#pw-redesign-v3 .pw-waitrow{flex-direction:column}}
@@ -629,7 +652,7 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
           </form>
           <p class="pw-waitcustomer">Already a customer? The <a href="https://propwash.base44.app/login" target="_blank" rel="noopener">Owner Portal</a> has your visits, photos, messages and invoices in your browser today.</p>
         </div>
-        <div class="pw-appphones"><img src="../../assets/app/hero-my-slip.webp" width="640" height="1310" alt=""></div>
+        <div class="pw-appphones"><img src="../../assets/app/phone-bite-windows.webp" width="640" height="1310" alt=""><img src="../../assets/app/hero-my-slip.webp" width="640" height="1310" alt=""></div>
       </div>
     </section>
 <script>
