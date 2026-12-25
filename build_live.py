@@ -74,352 +74,290 @@ CITY_ORDER = [
     ("fort-lauderdale", "Fort Lauderdale"),
 ]
 
-# Verified local facts and page-specific copy live here. The builder never fills
-# blank local fields or invents place names.
+# Page-specific city copy. Check every local fact against a source before adding it
+# (rules: propwash-wake/website/WRITING.md).
 CITY_DATA = {
     "boca-raton": {
         "city": "Boca Raton",
         "county": "Palm Beach County",
-        "waterways": ["the Intracoastal Waterway", "Lake Boca Raton", "the Boca Raton Inlet"],
-        "marinas": ["The Boca Raton Resort & Club Marina", "Mizner Marina"],
-        "ramps": ["Silver Palm Park", "Spanish River Park", "James Rutherford Park"],
-        "neighborhoods": ["Royal Palm Yacht & Country Club", "Boca Bayou", "Lake Wyman"],
-        "local_note": "Boca runs on 77-plus miles of canals and lakes feeding one of the prettiest inlets on the coast; Silver Palm Park on Palmetto Park Road is the city's public ramp to the Intracoastal.",
         "hero_image": "assets/v4/hero-poster.webp",
         "neighbors": ["delray-beach", "deerfield-beach"],
         "title": "Mobile Boat Detailing in Boca Raton, FL | Propwash Marine",
-        "meta_description": "Mobile boat detailing in Boca Raton for boats on Lake Boca, the Intracoastal and local canals, from Captain's Washes to ceramic protection.",
+        "meta_description": "We're based in Boca Raton and detail boats at your dock, lift, Slip or driveway. Washes, Full Details, compounding, wax and ceramic. Free quotes.",
         "intro": [
-            "We provide mobile boat detailing for Boca Raton boats along the Intracoastal Waterway, Lake Boca Raton and the Boca Raton Inlet.",
-            "We work around marina access, public ramps, private docks, lifts and driveways across the city.",
-            "The service plan follows the finish and storage setup, whether the boat needs a single reset or recurring care.",
+            "We're based in Boca Raton, and we come to your boat. We work at private docks, marina Slips, on lifts and in driveways, on anything from one wash to compounding and ceramic coating.",
+            "Tell us what you run and where it sits. We'll send you a price in writing, and you don't need to be there for the work.",
         ],
-        "services_lead": "Boca Raton boats see salt, sun and frequent use in different combinations, so we match the wash, correction and protection to the finish in front of us.",
-        "services_heading": "Care shaped around the boat.",
-        "process_lead": "A Boca Raton visit starts with clear boat details and ends with documented work, without requiring the owner to wait dockside.",
-        "process_heading": "From photos to finish.",
-        "services": [
-            ("Captain's Wash", "A focused exterior service clears salt and surface buildup when a Boca Raton boat needs more than a quick rinse."),
-            ("Full Detail", "Brightwork, hatch lips, compartments, seating and interior surfaces receive a thorough condition-based reset."),
-            ("Wax Protection", "After cleaning and preparation, machine-applied wax restores depth while adding a practical protective layer."),
-            ("Compound + Polish", "Oxidation is corrected in stages, with polishing throughout and wet sanding reserved for finishes that require it."),
-            ("Ceramic Coating", "The coating package is selected only after the gelcoat has been evaluated and prepared for long-term protection."),
-            ("Membership Plans", "Scheduled washes and deeper monthly care keep Boca Raton owners informed through visit photos and service records."),
+        "local_heading": "After a Saturday on Lake Boca.",
+        "local_body": [
+            "A day anchored on Lake Boca leaves sunscreen on the seats, spilled drinks in the cup holders and footprints in the non-skid. Run out the inlet and you bring salt home too.",
+            "Most of that comes off easily the same week. After a month in the sun, the spills have set into stains and the salt has started rust spots around the screws and hinges. Regular washes get to it before then.",
         ],
-        "steps": [
-            ("Show us the Boca Raton boat.", "Send its length, make, storage setup and photographs of the finish or problem areas."),
-            ("Set the correct scope.", "We review the condition before recommending washing, detailing, correction, protection or a combination."),
-            ("Coordinate boat access.", "The crew confirms the marina, ramp, lift or driveway arrangements needed for the scheduled visit."),
-            ("See what was completed.", "Finished-work photos and service information are organized in the Owner Portal after the appointment."),
+        "local_notes": [
+            ("Behind a guard gate", "If you live in Royal Palm Yacht & Country Club or another gated community, add us to the guest list for the day. Give us any codes ahead of time and we'll take it from there."),
+            ("On a lift", "A lift keeps the hull out of the water. It doesn't keep off the sun or the salt air, so the deck, glass and rails still need regular washing."),
+            ("On a trailer", "If you launch at Silver Palm Park and keep the boat at home, we can work in the driveway. We need room to walk around it and a hose connection."),
         ],
-        "cta_title": "Put your Boca Raton boat on our list.",
-        "cta_body": "Send the boat details, where it sits and what you want addressed. We will turn that information into a condition-based quote.",
+        "faqs": [
+            ("How often should I have my boat washed in Boca?", "Every week or two if it sits outside and you use it most weekends. Once a month can be enough for a covered boat that you rinse after every trip. Tell us how you use it and we'll suggest a schedule."),
+            ("Can you get mildew off the seats?", "Usually, yes. Cleaning mold and mildew off the seats is part of a Full Detail. If it has stained the vinyl itself, it may lighten and not come out completely. We'll tell you that before we start."),
+            ("Should I get wax or ceramic coating?", "Wax makes sense if the gelcoat is in good shape and you're happy to redo it. Ceramic costs more and lasts longer, but any oxidation has to be compounded off first. Send us photos and we'll tell you which one we'd do."),
+            ("Do you also go to Delray Beach, Highland Beach and Deerfield Beach?", "Yes, all three. They're the next towns up and down the coast from us."),
+        ],
+        "cta_title": "Tell us about your boat.",
+        "cta_body": "Send the length, the make and where you keep it in Boca. Add a photo of anything that bothers you. The quote is free.",
     },
     "delray-beach": {
         "city": "Delray Beach",
         "county": "Palm Beach County",
-        "waterways": ["the Intracoastal Waterway", "Lake Boca"],
-        "marinas": ["the Delray Beach City Marina", "Delray Harbor Club Marina"],
-        "ramps": ["Knowles Park", "Mangrove Park"],
-        "neighborhoods": ["the Marina Historic District", "the Atlantic Avenue corridor"],
-        "local_note": "The City Marina sits in the historic Marina District right on the Intracoastal, a short walk off Atlantic Avenue.",
         "hero_image": "assets/v4/gallery1.webp",
         "neighbors": ["boca-raton", "deerfield-beach"],
         "title": "Mobile Boat Detailing in Delray Beach, FL | Propwash Marine",
-        "meta_description": "Dockside boat detailing in Delray Beach along the Intracoastal and Lake Boca, including full details, correction, coatings and maintenance.",
+        "meta_description": "Boat detailing in Delray Beach at your dock, lift or Slip, including liveaboards at the City Marina. We're based next door in Boca Raton.",
         "intro": [
-            "We bring dockside boat detailing to Delray Beach boats kept along the Intracoastal Waterway and Lake Boca.",
-            "Service is available around the Delray Beach City Marina, Delray Harbor Club Marina and the city's listed launch points.",
-            "We assess the actual finish before shaping a one-time service or ongoing care schedule.",
+            "Delray Beach is the next town up from us, so getting to your boat is easy. We'll wash, detail, wax or ceramic coat it wherever it's tied up.",
+            "Call or send the boat's details, and we'll write up a price. You can be at work while we do it.",
         ],
-        "services_lead": "For Delray Beach owners, the starting point is the boat itself: how the finish looks, where it is kept and what it needs before the next run.",
-        "services_heading": "Built around your boat.",
-        "process_lead": "From the first Delray Beach photo to the final visit record, the scope stays tied to the boat's real condition and access.",
-        "process_heading": "How a visit comes together.",
-        "services": [
-            ("Captain's Wash", "This one-time exterior wash removes salt and everyday grime when the boat needs focused attention outside a membership."),
-            ("Full Detail", "A full reset reaches brightwork, hatch lips, storage areas, upholstery, interior surfaces, rust marks and staining."),
-            ("Wax Protection", "Machine application follows proper surface preparation to leave the gelcoat glossier and better protected."),
-            ("Compound + Polish", "We tailor correction to the level of oxidation, polish the finish and wet sand only where the condition calls for it."),
-            ("Ceramic Coating", "Preparation is defined first, then the ceramic package is matched to the boat and its expected maintenance."),
-            ("Membership Plans", "Recurring Delray Beach care combines a chosen wash cadence with visit photos, records and scheduled deeper work."),
+        "local_heading": "Living aboard? We'll work around you.",
+        "local_body": [
+            "The Delray Beach City Marina has a couple dozen Slips, and some of the people in them live on their boats. Detailing a home is different from detailing a boat that's locked up. We need to know which parts you're using, when you want quiet and what should stay where it is.",
+            "Tell us that up front and we can do the outside one day and the cabin another.",
         ],
-        "steps": [
-            ("Begin with your Delray boat.", "Provide the length, make, storage location and useful close-ups of anything that needs attention."),
-            ("Receive a tailored recommendation.", "The proposed work reflects the boat's finish rather than a preset package chosen sight unseen."),
-            ("Pick a workable visit.", "We arrange access at the Slip, launch area, lift or driveway and arrive with the required equipment."),
-            ("Review the Delray result.", "The Owner Portal keeps completed-visit images, invoices and service history together for later reference."),
+        "local_notes": [
+            ("At the City Marina", "Let the marina office know we're coming, and tell us if they have rules about hoses, products or parking."),
+            ("Behind your house", "We need a way to the dock and a working spigot. If a gate or alarm is involved, send the code before the day."),
         ],
-        "cta_title": "Tell us about your Delray Beach boat.",
-        "cta_body": "Share the vessel, its location and the areas that need work. We will recommend the right scope and follow up with a custom quote.",
+        "faqs": [
+            ("Can you clean the cabin while I'm living in it?", "Yes. Clear off the surfaces you want done and put away valuables. We'll agree on the areas and the hours before we start."),
+            ("Do you go to Boynton Beach and Gulf Stream?", "Yes, we cover both."),
+            ("Can I book one wash without joining a plan?", "Yes. That's our Captain's Wash. If the boat has rust spots or stains a wash won't fix, we'll tell you a Full Detail makes more sense."),
+        ],
+        "cta_title": "We're one town over.",
+        "cta_body": "Tell us the make, the length and which dock it's on in Delray. The quote is free.",
     },
     "deerfield-beach": {
         "city": "Deerfield Beach",
         "county": "Broward County",
-        "waterways": ["the Intracoastal Waterway", "the Hillsboro Inlet", "the Hillsboro River"],
-        "marinas": ["Cove Marina", "Marina One", "Pennell's Marine"],
-        "ramps": ["Pioneer Park"],
-        "neighborhoods": ["The Cove"],
-        "local_note": "A serious offshore-fishing community built around the Hillsboro Inlet; Cove Marina sits on the Intracoastal just south of it, where boats stage before dawn runs.",
         "hero_image": "assets/v4/gallery3.webp",
         "neighbors": ["boca-raton", "lighthouse-point"],
         "title": "Boat Detailing in Deerfield Beach, FL | Propwash Marine",
-        "meta_description": "Boat detailing in Deerfield Beach for vessels near the Hillsboro Inlet, Intracoastal and Hillsboro River, with mobile washes and finish care.",
+        "meta_description": "Boat detailing in Deerfield Beach for boats that fish: blood, bait and salt cleaned off, rust spots treated, gelcoat restored. We come to you.",
         "intro": [
-            "We bring mobile detailing to Deerfield Beach boats around the Intracoastal Waterway, Hillsboro Inlet and Hillsboro River.",
-            "Our mobile crew serves boats associated with Cove Marina, Marina One, Pennell's Marine and Pioneer Park access.",
-            "Each recommendation accounts for the finish, how the boat is stored and the care it receives between offshore runs.",
+            "If you fish out of Deerfield Beach, we'll clean up after it. We come to your dock, lift, Slip or driveway for anything from one wash to a full compound and polish.",
+            "Tell us the boat and how often it goes out. We'll put a price in writing.",
         ],
-        "services_lead": "Deerfield Beach owners can combine an immediate cleanup with the correction, protection or repeat schedule their boat actually requires.",
-        "services_heading": "Ready for the next run.",
-        "process_lead": "For a Deerfield appointment, useful photos and access details let us define the work before the crew reaches the boat.",
-        "process_heading": "A clearer service path.",
-        "services": [
-            ("Captain's Wash", "A thorough mobile wash handles the salt and deck buildup left behind when the Deerfield boat comes back in."),
-            ("Full Detail", "The reset covers exterior details, hatch edges, hardware, seating, compartments and requested interior cleaning."),
-            ("Wax Protection", "Prepared surfaces receive machine-applied wax to improve gloss and give the finish an added defense."),
-            ("Compound + Polish", "Correction reduces oxidation and restores clarity through a measured compound-and-polish sequence."),
-            ("Ceramic Coating", "Ceramic protection begins with the necessary cleaning and correction so the coating is never placed over a neglected surface."),
-            ("Membership Plans", "Planned visits help a Deerfield Beach boat stay cleaner between outings while giving the owner a photo record each time."),
+        "local_heading": "Fish blood doesn't wait.",
+        "local_body": [
+            "Rinsed off at the dock, blood is a two-minute job. Baked on by the next morning, it stains gelcoat and vinyl and gets into the texture of the non-skid. Bait and scales do the same thing in the fish box, and that's where the smell comes from.",
+            "Salt is slower. It sits in the rod holders, the hinges and the tower welds until rust runs down from them. A Full Detail goes after those spots by hand.",
         ],
-        "steps": [
-            ("Document the Deerfield boat.", "Send basic specifications, its usual location and photographs that show the overall condition."),
-            ("Define what the finish needs.", "We separate immediate cleaning from correction and protection before presenting the recommended scope."),
-            ("Confirm the access plan.", "Timing is coordinated around the marina, Pioneer Park, private dock, lift or driveway involved."),
-            ("Receive the service record.", "Once complete, the visit is supported by images and account details inside the Owner Portal."),
+        "local_notes": [
+            ("When you get back in", "Rinse the cockpit first, before the blood dries. Then do the rods, the tower and the outboards. Leave the fish box open so it can dry."),
+            ("If you launch at Pioneer Park", "That ramp is on the Hillsboro Canal and it's salt water, so the trailer needs a fresh water rinse as much as the boat does."),
         ],
-        "cta_title": "Get your Deerfield Beach boat ready.",
-        "cta_body": "Show us where the boat is kept and what the finish is doing. We will respond with the most useful next service.",
+        "faqs": [
+            ("Can you get old blood stains out of non-skid?", "Often. It takes a cleaner and a brush, and a stain that's been there for months may only fade. Send a photo and we'll give you an honest guess."),
+            ("Do you clean towers and hardtops?", "Yes. Tell us if the boat has a tower when you ask for a price, because it adds time."),
+            ("I fish every weekend. What plan makes sense?", "Weekly or every two weeks. Gold adds a Full Detail every month, which is what keeps rust and stains from piling up on a boat that works that hard."),
+        ],
+        "cta_title": "What are you fishing on?",
+        "cta_body": "Tell us the make, the length and if it has a tower. The quote is free.",
     },
     "pompano-beach": {
         "city": "Pompano Beach",
         "county": "Broward County",
-        "waterways": ["the Intracoastal Waterway", "the Hillsboro Inlet"],
-        "marinas": ["Sands Harbor Resort & Marina", "Aquamarina Hidden Harbour", "Hillsboro Inlet Marina"],
-        "ramps": ["Alsdorf Park"],
-        "neighborhoods": [],
-        "local_note": "Fast ocean access through the Hillsboro Inlet with no fixed bridges; Alsdorf Park on the NE 14th Street Causeway is the main public ramp.",
         "hero_image": "assets/v4/compound.webp",
         "neighbors": ["lighthouse-point", "fort-lauderdale"],
         "title": "Boat Detailing in Pompano Beach, FL | Propwash Marine",
-        "meta_description": "Mobile boat detailing in Pompano Beach near the Hillsboro Inlet and Intracoastal, with wash, polishing, ceramic and recurring care options.",
+        "meta_description": "Boat detailing in Pompano Beach in your driveway, on your lift or at your dock. Trailer boats, center consoles and yachts. Free quotes.",
         "intro": [
-            "We detail Pompano Beach boats based along the Intracoastal Waterway and near the Hillsboro Inlet.",
-            "We coordinate mobile service for vessels around Sands Harbor Resort & Marina, Aquamarina Hidden Harbour, Hillsboro Inlet Marina and Alsdorf Park.",
-            "The work can range from a direct wash to multi-stage finish restoration and scheduled upkeep.",
+            "Got a boat on a trailer in Pompano Beach? We'll detail it in your driveway. Boats on a lift or in a Slip are fine too.",
+            "Tell us what it is and what shape it's in, and we'll send a price in writing.",
         ],
-        "services_lead": "Pompano Beach boating can put salt back on a clean finish quickly, making the right preparation and care cadence more valuable than a generic package.",
-        "services_heading": "Salt handled at the source.",
-        "process_lead": "A few accurate details help us plan a Pompano visit around the boat, its access point and the result the owner wants.",
-        "process_heading": "Plan it. Clean it. Prove it.",
-        "services": [
-            ("Captain's Wash", "The Captain's Wash gives a Pompano Beach boat a deliberate top-to-bottom exterior cleanup after regular use."),
-            ("Full Detail", "Detailed attention extends through metalwork, hatches, seating, compartments, staining and selected cabin surfaces."),
-            ("Wax Protection", "Wax is machine-applied after preparation to sharpen the reflection and leave a useful sacrificial barrier."),
-            ("Compound + Polish", "A staged correction plan addresses dull or oxidized gelcoat before refining it to an even finish."),
-            ("Ceramic Coating", "Coating work includes the surface preparation needed for consistent bonding, gloss and maintainability."),
-            ("Membership Plans", "A repeat Pompano schedule keeps salt and light staining from becoming the next large detailing project."),
+        "local_heading": "A driveway is a good place to fix gelcoat.",
+        "local_body": [
+            "A trailer boat gets the same sun as one at a dock, and more of the hull is out in it. That's why the side facing south is often the chalky one. The good news is that on a trailer we can walk right up to nearly all of it, which makes compounding and polishing much easier than leaning off a dock.",
+            "If you launch at Alsdorf Park, the ramp puts you straight into the salt water of the Intracoastal. Rinse the boat and the trailer when you get home, brakes and rollers too.",
         ],
-        "steps": [
-            ("Introduce the Pompano vessel.", "Tell us the dimensions, model, storage arrangement and the visible issues you want solved."),
-            ("Match work to condition.", "Photos guide the initial recommendation for washing, detailing, oxidation removal or protective treatment."),
-            ("Arrange the mobile appointment.", "We settle the arrival window and access instructions for the marina, ramp, lift or home location."),
-            ("Keep the outcome on file.", "Post-visit documentation gives the owner a clear record of what the Pompano boat received."),
+        "local_notes": [
+            ("What we need in the driveway", "Room to walk all the way around, a hose, and an outlet if we're running polishers. Shade helps but we can do without it."),
+            ("If it's covered", "Pull the cover back now and then. Trapped damp grows mildew on the seats, and it's easier to catch early."),
         ],
-        "cta_title": "Plan the next Pompano Beach service.",
-        "cta_body": "Describe the boat and the result you are after. We will review the condition and prepare a practical quote.",
+        "faqs": [
+            ("How do I know if it needs compounding or just wax?", "Rub the hull with a dark cloth. White powder means oxidation, and that has to be compounded off. If the cloth stays clean and the hull still shines, wax is enough."),
+            ("Will my HOA let you work in the driveway?", "Check before you book. Some HOAs have rules on hours, water use or outside crews. Tell us what they are and we'll plan around them."),
+            ("Do you do small boats?", "Yes. Bay boats, skiffs and center consoles are all welcome. The price goes by length, so a small boat costs less."),
+        ],
+        "cta_title": "Send us the before picture.",
+        "cta_body": "A photo of each side, the length and the make are enough for us to start. The quote is free.",
     },
     "lighthouse-point": {
         "city": "Lighthouse Point",
         "county": "Broward County",
-        "waterways": ["the Intracoastal Waterway", "the Hillsboro Inlet"],
-        "marinas": ["Lighthouse Point Yacht Club"],
-        "ramps": [],
-        "neighborhoods": ["the deep-water canal district"],
-        "local_note": "A canal-front, deep-water community minutes from the Hillsboro Inlet and its historic lighthouse; the Yacht Club marina handles sport-fishing craft and yachts from 30 to 120 feet.",
         "hero_image": "assets/v4/detailTower.webp",
         "neighbors": ["deerfield-beach", "pompano-beach"],
         "title": "Boat Detailing in Lighthouse Point, FL | Propwash Marine",
-        "meta_description": "Dockside boat detailing in Lighthouse Point for canal-front boats near the Intracoastal and Hillsboro Inlet, from washes to finish protection.",
+        "meta_description": "Boat detailing in Lighthouse Point at the dock behind your house or your Slip. Regular washes, Full Details, compounding, wax and ceramic.",
         "intro": [
-            "We offer dockside detailing for Lighthouse Point boats throughout the deep-water canal district and along the Intracoastal Waterway.",
-            "The service area includes vessels at Lighthouse Point Yacht Club and boats positioned for access to the Hillsboro Inlet.",
-            "We shape each visit around surface condition, deck area, access and the owner's preferred level of upkeep.",
+            "Your boat is probably right behind your house, and that's where we'll work on it. We do washes, Full Details, compounding, wax and ceramic coating in Lighthouse Point, on the lift or in the water.",
+            "You don't have to wait around for us. Give us a way to the dock, and look at the photos when we're done.",
         ],
-        "services_lead": "Lighthouse Point boats vary from sport-fishing craft to larger yachts, so surface area and condition guide every recommendation.",
-        "services_heading": "Attention at every level.",
-        "process_lead": "Planning the Lighthouse Point job in advance helps the crew account for dock access, upper structures and the exact finish work involved.",
-        "process_heading": "Access through aftercare.",
-        "services": [
-            ("Captain's Wash", "A dedicated exterior wash removes accumulated salt and traffic from a Lighthouse Point boat between larger services."),
-            ("Full Detail", "From hatch lips to hardtops, the crew works through the high-touch and easily missed surfaces that define a complete detail."),
-            ("Wax Protection", "Properly prepared gelcoat is finished with machine-applied wax for renewed shine and straightforward protection."),
-            ("Compound + Polish", "We scale the correction process to the vessel's oxidation, surface area and reachable sections."),
-            ("Ceramic Coating", "A boat-specific preparation plan supports ceramic coverage across the selected exterior surfaces."),
-            ("Membership Plans", "Recurring dockside care gives Lighthouse Point owners a consistent wash rhythm and proof after each completed visit."),
+        "local_heading": "White spots after you rinse?",
+        "local_body": [
+            "With 18 miles of waterways in Lighthouse Point, a lot of boats live a few steps from a garden hose. Hosing yours off gets rid of the salt. But if it dries in the sun, the minerals in the hose water stay behind, and those are the white spots you see on dark gelcoat and glass.",
+            "The fix is boring: dry the boat. We dry by hand after every wash. If the spots have already baked on, they may need a spot remover or a polish.",
         ],
-        "steps": [
-            ("Outline the Lighthouse Point boat.", "Length, make, berth details and representative photos establish the starting condition."),
-            ("Account for every surface.", "We consider decks, towers, hardtops and finish defects when forming the recommended service."),
-            ("Set dockside logistics.", "Access is confirmed with the owner before equipment and crew arrive at the boat."),
-            ("Follow the care history.", "Portal records make it easier to review finished visits and plan the vessel's next round of attention."),
+        "local_notes": [
+            ("If you rinse it yourself", "Do it in the shade or late in the day, and dry the glass and any dark gelcoat before the sun does."),
+            ("At the Yacht Club", "If you keep the boat at Lighthouse Point Yacht Club, ask the dock office how they want outside crews to check in, and pass it on to us."),
         ],
-        "cta_title": "Build care around your Lighthouse Point boat.",
-        "cta_body": "Send its size, dockage and current condition. We will account for the full surface area before quoting the work.",
+        "faqs": [
+            ("Can you get white water spots off the hull?", "Usually. Fresh ones come off with a spot remover. Older ones can etch into the surface and need polishing."),
+            ("Can you come on a set schedule?", "Yes. That's what a membership is: every week, every two weeks or every month, with photos after each visit."),
+            ("Do you need me home to let you in?", "No. A side gate and a hose we can use are enough. Send any codes ahead of time."),
+        ],
+        "cta_title": "Tell us what's on the dock.",
+        "cta_body": "Send the length, the make and how you get to the water from the street. The quote is free.",
     },
     "fort-lauderdale": {
         "city": "Fort Lauderdale",
         "county": "Broward County",
-        "waterways": ["the New River", "the Intracoastal Waterway", "the Port Everglades inlet"],
-        "marinas": ["Bahia Mar Yachting Center", "Las Olas Marina", "Pier Sixty-Six Marina", "Lauderdale Marina", "Hall of Fame Marina"],
-        "ramps": ["Cooley's Landing", "George English Park"],
-        "neighborhoods": ["Las Olas Isles", "Seabreeze Boulevard", "Coral Ridge", "Rio Vista"],
-        "local_note": "The 'Yachting Capital of the World' and the 'Venice of America,' with 165-plus miles of navigable water and the country's largest in-water boat show every fall.",
         "hero_image": "assets/v4/detailMain.webp",
         "neighbors": ["pompano-beach", "lighthouse-point"],
         "title": "Boat Detailing in Fort Lauderdale, FL | Propwash Marine",
-        "meta_description": "Mobile boat detailing in Fort Lauderdale across the New River, Intracoastal and leading marinas, including detailing, correction and coatings.",
+        "meta_description": "Boat detailing in Fort Lauderdale at your dock, lift or marina Slip. Center consoles to yachts: washes, Full Details, compounding and ceramic.",
         "intro": [
-            "We provide Fort Lauderdale boat detailing along the New River, Intracoastal Waterway and Port Everglades inlet.",
-            "Our service map reaches the supplied marina locations as well as Las Olas Isles, Coral Ridge, Rio Vista and the Seabreeze Boulevard area.",
-            "We quote each boat from its condition and surface area instead of assuming every yacht needs the same package.",
+            "Keep your boat in Fort Lauderdale? We'll come to it. We wash, detail, compound and ceramic coat boats at home docks, on lifts and in marina Slips, including yachts over 50 feet.",
+            "Tell us the boat and where it's tied up. We'll send a price in writing, and we send photos when the work is done.",
         ],
-        "services_lead": "Fort Lauderdale's range of dockage and vessel sizes calls for care that scales from a clean center console to a multi-deck yacht.",
-        "services_heading": "Care scaled to the yacht.",
-        "process_lead": "Detailed access information keeps a Fort Lauderdale appointment organized across busy marinas, riverfront Slips and residential docks.",
-        "process_heading": "Organized across the waterfront.",
-        "services": [
-            ("Captain's Wash", "A comprehensive exterior wash resets a frequently used Fort Lauderdale boat without turning the visit into a full detail."),
-            ("Full Detail", "The service works systematically across deck surfaces, hardware, hatch channels, seating, storage and requested interior areas."),
-            ("Wax Protection", "Machine-applied wax follows cleaning and preparation to bring stronger gloss back to the visible finish."),
-            ("Compound + Polish", "Correction intensity is selected after inspection, then refined through polishing for a more uniform appearance."),
-            ("Ceramic Coating", "We prepare and coat the agreed surfaces according to the boat's condition, scale and maintenance goals."),
-            ("Membership Plans", "Fort Lauderdale memberships organize recurring washes, deeper care, scheduling and visit documentation in one plan."),
+        "local_heading": "First, how do we get to the boat?",
+        "local_body": [
+            "In Fort Lauderdale that's a real question. Your boat could be behind a house in Las Olas Isles or Rio Vista, on the New River downtown, or at the far end of a marina dock with paid parking. We ask about parking, gates and dock access when we quote, so nobody is calling you from the street on the day.",
+            "The next question is size, because surface area is what takes the time. A 28-foot center console and a 60-foot yacht both need the salt off. The yacht also has more decks, more glass and a lot more stainless, so we quote boats over 50 feet one at a time.",
         ],
-        "steps": [
-            ("Profile the Fort Lauderdale yacht.", "Share the vessel length, layout, marina or neighborhood and photographs of its present finish."),
-            ("Map the work before arrival.", "The quote separates routine cleaning, detailed restoration, correction and protective options."),
-            ("Coordinate a complex waterfront.", "We confirm entry, parking, dock and vessel access so the service day begins efficiently."),
-            ("Track every finished appointment.", "Owners receive an organized digital history with post-service images and account records."),
+        "local_notes": [
+            ("Behind the house", "We work from your dock or with the boat up on the lift. We need a way through to the back yard and a hose connection near the boat."),
+            ("At a marina", "Ask the dockmaster what they need from outside crews before we come. Some want us to check in or be on a list. Tell us the rules and we'll follow them."),
+            ("With a captain or manager", "If someone else looks after the boat, give us their number. We can set up access and timing with them directly."),
         ],
-        "cta_title": "Quote your Fort Lauderdale boat properly.",
-        "cta_body": "Give us the vessel, marina or dock location and the finish concerns. We will define an appropriate dockside scope.",
+        "faqs": [
+            ("Do you detail yachts over 50 feet?", "Yes. We quote each one on its own, and the same goes for any boat with a tower or more than one deck. Send the length, the layout and a few photos so we can work out how long it will take."),
+            ("Can you detail my boat while it's in the water?", "Yes. We can wash and detail it right in the Slip, from the waterline up. If compounding or coating would go better with the boat on a lift or trailer, we'll say so in the quote."),
+            ("Do you clean the cabin too?", "Yes. A Full Detail includes the interior. If the cabin needs more than that, such as shampooed upholstery, the headliner, the galley or the head, we quote an interior deep cleaning."),
+            ("Which parts of Fort Lauderdale do you cover?", "All of it, including Las Olas Isles, Rio Vista, Coral Ridge, Harbor Beach and the New River. Fort Lauderdale is the south end of our area. If you're farther south, call and ask."),
+        ],
+        "cta_title": "Tell us where it's tied up.",
+        "cta_body": "Send the length, the make and the dock or marina, plus anything we should know about parking or access. The quote is free.",
     },
     "palm-beach": {
         "city": "Palm Beach",
         "county": "Palm Beach County",
-        "waterways": ["the Lake Worth Lagoon", "the Palm Beach (Lake Worth) Inlet", "the Intracoastal Waterway"],
-        "marinas": [],
-        "ramps": [],
-        "neighborhoods": ["the Worth Avenue estate section", "Peanut Island (nearby anchorage)"],
-        "local_note": "Palm Beach estates line the Lake Worth Lagoon with private dockage; ocean access runs through the Palm Beach Inlet by the Port of Palm Beach, with Peanut Island a popular anchorage just north.",
         "hero_image": "assets/v4/memberPlatinum.webp",
         "neighbors": ["jupiter", "delray-beach"],
         "title": "Mobile Boat Detailing in Palm Beach, FL | Propwash Marine",
-        "meta_description": "Boat detailing in Palm Beach at your Slip or private dock on the Lake Worth Lagoon: washes, Full Details, wax, correction and ceramic coating.",
+        "meta_description": "Boat detailing in Palm Beach at your dock, lift or Slip. Washes, Full Details, wax and ceramic coating, with photos sent to you after every visit.",
         "intro": [
-            "We do mobile boat detailing in Palm Beach at your Slip, for boats along the Lake Worth Lagoon and Intracoastal Waterway.",
-            "Private dockage lines the estates near the Worth Avenue section, while ocean access runs through the Palm Beach (Lake Worth) Inlet by the Port of Palm Beach.",
-            "Peanut Island is a nearby anchorage, and every service is planned around the boat's location, condition and care requirements.",
+            "We wash, detail, wax and ceramic coat boats in Palm Beach, right where you keep them. That can be the dock behind your house, a lift, or a Slip on the Lake Worth Lagoon.",
+            "You don't have to be in town. Give us access and we'll send you photos when the boat is done.",
         ],
-        "services_lead": "Palm Beach dockside care begins with discretion, access planning and a close look at the surfaces that determine the true scope.",
-        "services_heading": "Care that meets the vessel.",
-        "process_lead": "For a privately docked Palm Beach boat, clear instructions and advance condition photos keep the service precise from arrival through documentation.",
-        "process_heading": "A measured dockside process.",
-        "services": [
-            ("Captain's Wash", "A deliberate exterior cleaning handles salt, dust and surface residue for Palm Beach boats needing immediate presentation care."),
-            ("Full Detail", "The detail reaches refined exterior elements, hatch channels, upholstery, storage spaces and agreed interior sections."),
-            ("Wax Protection", "Surface preparation and machine-applied wax produce a polished result with an additional layer between the gelcoat and exposure."),
-            ("Compound + Polish", "Dullness and oxidation are evaluated section by section before correction brings clarity back to the finish."),
-            ("Ceramic Coating", "Selected surfaces receive coating only after the underlying condition has been cleaned, corrected and made ready."),
-            ("Membership Plans", "A custom Palm Beach cadence combines recurring attention with recorded visits and planned deeper detailing."),
+        "local_heading": "The boat ages while you're away.",
+        "local_body": [
+            "A boat docked on the Lake Worth Lagoon sits in salt water and full sun even when nobody uses it. Salt dries on the rails and glass. Rust spots start around the screws and hinges. Leave it long enough and the gelcoat turns dull and chalky, which takes compounding to fix.",
+            "If you're only in Palm Beach for part of the year, plan for the months you're gone. Regular washes keep the salt from building up, and you can look through the photos from every visit wherever you are.",
         ],
-        "steps": [
-            ("Describe the Palm Beach vessel.", "Provide its dimensions, model, private dock arrangement and current-condition imagery."),
-            ("Develop a measured scope.", "We identify which areas need cleaning, restoration or protection before finalizing the recommendation."),
-            ("Confirm private access.", "Arrival and dock instructions are settled directly so the crew can work without unnecessary interruption."),
-            ("Retain a clear record.", "Completion photographs and account documents stay available to the owner through the portal."),
+        "local_notes": [
+            ("At your house", "Tell us about the gate, the alarm, the dog and the best way to walk to the dock. We keep those notes with your boat so you only explain it once."),
+            ("At the marina", "If you're at the Town of Palm Beach Marina or another one nearby, ask the dock office what it needs from outside crews. We'll follow whatever they ask for."),
+            ("Before you fly in", "Give us the date you arrive. We'll plan the wash or Full Detail ahead of it, with some room for rain."),
         ],
-        "cta_title": "Arrange Palm Beach dockside care.",
-        "cta_body": "Tell us where the boat is kept and how you want it presented. We will prepare a scope suited to the vessel.",
+        "faqs": [
+            ("Do I need to be in Palm Beach when you come?", "No. We need permission to be there, a way to reach the boat and fresh water at the dock. You'll get photos when we finish."),
+            ("My boat sat all summer. What does it need?", "Probably a Full Detail first. Then rub a clean hand along the hull. If it comes away white, the gelcoat is oxidized and needs a compound and polish before wax or ceramic. Send us photos and we'll tell you what we see."),
+            ("Do you go to West Palm Beach, North Palm Beach and Palm Beach Gardens?", "Yes. We go as far north as Stuart, so all three are on our way. Just tell us where the boat is."),
+            ("Do you work on sportfish and larger yachts?", "Yes. Towers, extra decks and anything over 50 feet add a lot of surface to clean, so we price those boats individually. Send the length and a few photos."),
+        ],
+        "cta_title": "Tell us where you keep it.",
+        "cta_body": "Send the length and the make. If you're out of town, a recent photo from whoever checks on the boat is plenty. The quote is free.",
     },
     "jupiter": {
         "city": "Jupiter",
         "county": "Palm Beach County",
-        "waterways": ["the Jupiter Inlet", "the Loxahatchee River", "the Intracoastal Waterway"],
-        "marinas": ["Loggerhead Marina – Jupiter", "Jupiter Pointe Club & Marina"],
-        "ramps": ["DuBois Park"],
-        "neighborhoods": ["the Jupiter Inlet Lighthouse area", "Jupiter Island", "the Jupiter Sandbar"],
-        "local_note": "Run out the Jupiter Inlet to the Gulf Stream, or up the mangrove-lined Loxahatchee River past the historic red lighthouse; the Sandbar near Cato's Bridge is the weekend gathering spot.",
         "hero_image": "assets/v4/covers.webp",
         "neighbors": ["palm-beach", "stuart"],
         "title": "Mobile Boat Detailing in Jupiter, FL | Propwash Marine",
-        "meta_description": "Mobile boat detailing in Jupiter around the inlet, Loxahatchee River and Intracoastal, with washes, full details and finish protection.",
+        "meta_description": "Boat detailing in Jupiter at your dock, lift, Slip or driveway. We get out the sand, salt and stains, and fix dull gelcoat. Free quotes.",
         "intro": [
-            "We serve Jupiter boats traveling through the Jupiter Inlet, Loxahatchee River and Intracoastal Waterway.",
-            "Mobile detailing is available around Loggerhead Marina – Jupiter, Jupiter Pointe Club & Marina and the DuBois Park launch area.",
-            "We build the work around how the vessel is used, where it stays and what its finish shows on inspection.",
+            "We'll come to your boat in Jupiter and wash it, detail it, or bring back gelcoat that's gone dull. Dock, lift, Slip or driveway all work.",
+            "Send a few photos and tell us where it's kept. You'll get a written price, and photos again when we finish.",
         ],
-        "services_lead": "Jupiter boats move between river, inlet and ocean conditions, making condition-based washing and protection central to the care plan.",
-        "services_heading": "River to inlet ready.",
-        "process_lead": "The Jupiter service process turns a short set of boat details into a planned visit with an accountable finish record.",
-        "process_heading": "Four steps to a ready boat.",
-        "services": [
-            ("Captain's Wash", "A substantial one-time wash clears the residue left by Jupiter outings and restores a cleaner deck-to-hull presentation."),
-            ("Full Detail", "Hardware, hatches, upholstery, compartments, staining and chosen interior spaces are addressed as one coordinated service."),
-            ("Wax Protection", "Once prepared, the finish is machine-waxed to recover shine and support easier ongoing care."),
-            ("Compound + Polish", "We choose the correction sequence from the visible oxidation rather than forcing every Jupiter boat through the same steps."),
-            ("Ceramic Coating", "The ceramic scope pairs suitable surface preparation with the protection level selected for the vessel."),
-            ("Membership Plans", "Recurring Jupiter visits help control salt and staining while keeping service evidence available after every appointment."),
+        "local_heading": "The sandbar comes home with you.",
+        "local_body": [
+            "After an afternoon at the Jupiter sandbar there's sand in the non-skid, the cup holders and the bottom of every compartment. A quick hose-down pushes a lot of it into corners and drains. In a Full Detail we open the hatches and get it out.",
+            "The water changes here too. The Loxahatchee starts fresh, turns brackish, and meets the salt at the Jupiter Inlet. A boat that does all three in one day needs a proper rinse afterward, including the parts you don't see from the dock.",
         ],
-        "steps": [
-            ("Send the Jupiter boat details.", "Length, make, normal location and photos give us the context needed to begin."),
-            ("Choose work from evidence.", "We use the visible condition to propose a wash, full detail, correction, coating or maintenance path."),
-            ("Schedule around local access.", "The agreed marina, park, private dock, lift or driveway instructions shape the arrival plan."),
-            ("Check the work remotely.", "The completed Jupiter visit is supported by images and service records in the Owner Portal."),
+        "local_notes": [
+            ("Before you leave the sandbar", "Keep a bucket of water by the ladder and have everyone dip their feet. It saves your non-skid and your drains."),
+            ("On a trailer", "If you launch at Burt Reynolds Park, we can meet the boat at your house afterward. Leave the hatches and drains where we can get to them."),
         ],
-        "cta_title": "Keep your Jupiter boat ready to run.",
-        "cta_body": "Send a few useful photos and the vessel's location. We will come back with the care level that fits its condition.",
+        "faqs": [
+            ("Do you clean inside the compartments?", "Yes, as part of a Full Detail. Take out anything you don't want moved or wet, and we'll do the rest."),
+            ("Do you go to Tequesta and Juno Beach?", "Yes. Both are between Stuart and Fort Lauderdale, which is the stretch we cover."),
+            ("My gelcoat looks dull even after a wash. Why?", "It's probably oxidized. Washing can't fix that, and wax only hides it for a while. It needs a compound and polish, then something on top to protect it."),
+        ],
+        "cta_title": "Where's the boat in Jupiter?",
+        "cta_body": "Send the address or marina, the length and the make. Photos of the deck and the hull side are the most useful. The quote is free.",
     },
     "stuart": {
         "city": "Stuart",
         "county": "Martin County",
-        "waterways": ["the St. Lucie River", "the St. Lucie Inlet", "the Manatee Pocket", "the Intracoastal Waterway"],
-        "marinas": ["Sailfish Marina of Stuart", "MarineMax Stuart", "Finest Kind Marina", "Whiticar Boat Works"],
-        "ramps": ["Sandsprit Park"],
-        "neighborhoods": ["historic downtown Stuart", "the Riverwalk", "the Manatee Pocket"],
-        "local_note": "The 'Sailfish Capital of the World,' with protected water in the no-wake Manatee Pocket and quick ocean access through the St. Lucie Inlet — the Gulf Stream sits about 10 miles out.",
         "hero_image": "assets/v4/blog3.webp",
         "neighbors": ["jupiter", "palm-beach"],
         "title": "Mobile Boat Detailing in Stuart, FL | Propwash Marine",
-        "meta_description": "Boat detailing in Stuart around the St. Lucie River, Manatee Pocket and local marinas, including mobile washes, correction and coatings.",
+        "meta_description": "Boat detailing in Stuart at your dock, Slip, lift or driveway. We clean off salt, rust spots and brown river stains, and restore chalky gelcoat.",
         "intro": [
-            "We provide Stuart boat detailing around the St. Lucie River, St. Lucie Inlet, Manatee Pocket and Intracoastal Waterway.",
-            "The mobile service area includes Sailfish Marina of Stuart, MarineMax Stuart, Finest Kind Marina, Whiticar Boat Works and Sandsprit Park.",
-            "Our recommendation follows the boat's present finish and the care it needs between river time and offshore use.",
+            "We detail boats in Stuart at your dock, in your Slip, on the lift or on the trailer, from the downtown riverfront to the Manatee Pocket.",
+            "Send us the boat and a photo of what's bothering you. We'll tell you what it needs and put the price in writing. You don't have to be there for the work.",
         ],
-        "services_lead": "Stuart's mix of protected water and quick inlet access puts different demands on a finish, which is why the boat determines the scope.",
-        "services_heading": "Prepared for Stuart water.",
-        "process_lead": "A Stuart appointment is organized from the first condition photos through the final portal record, with access settled before service day.",
-        "process_heading": "Scope, service and record.",
-        "services": [
-            ("Captain's Wash", "A complete exterior wash removes the salt and working grime that collect through regular Stuart boating."),
-            ("Full Detail", "The crew resets visible and hidden areas, including brightwork, hatch lips, upholstery, compartments and requested interiors."),
-            ("Wax Protection", "Prepared gelcoat is machine-waxed for a deeper finish and a renewable layer of everyday defense."),
-            ("Compound + Polish", "Oxidized sections receive the level of compounding, wet sanding and polishing supported by their condition."),
-            ("Ceramic Coating", "Coating recommendations account for preparation, boat use and the follow-up maintenance the surface will receive."),
-            ("Membership Plans", "Ongoing Stuart service keeps the boat on a chosen rhythm and documents the condition after each crew visit."),
+        "local_heading": "That brown line on the hull.",
+        "local_body": [
+            "Fresh water coming down the St. Lucie River is often dark with tannins, the same thing that colors tea. It leaves a brown stain along the waterline, and it shows most on a white hull. Run out the St. Lucie Inlet and you add salt to the rails, glass and tower.",
+            "Those are two different jobs. A wash takes care of fresh salt. The brown line needs a stain remover, and we include mild stain removal in a Full Detail. If the gelcoat has gone chalky, it soaks up stains faster, so compounding and wax will help keep the next one from setting in.",
         ],
-        "steps": [
-            ("Give us the Stuart starting point.", "Share the boat size, manufacturer, storage location and images of priority surfaces."),
-            ("Separate cleaning from restoration.", "We determine whether the vessel calls for routine care, a deeper reset or corrective finish work."),
-            ("Organize the northern visit.", "The crew coordinates marina, ramp or private-property access before traveling to the Stuart location."),
-            ("Use the record going forward.", "Visit photographs and account history support future maintenance decisions for the boat."),
+        "local_notes": [
+            ("After a run offshore", "Rinse the boat with fresh water the same day, even if we're coming that week. Start with the rails, hinges and tower, where rust shows up first."),
+            ("On a trailer", "If you launch at Sandsprit Park and tow the boat home, we can detail it in your driveway. On the trailer it's easy to reach that stained waterline."),
+            ("On a mooring", "If the boat is on a mooring in the Manatee Pocket, plan to bring it to a dock for the day. We need to step aboard and hook up to fresh water."),
         ],
-        "cta_title": "Schedule the right Stuart boat service.",
-        "cta_body": "Tell us the vessel, where it is and what has changed in the finish. We will recommend the next useful step.",
+        "faqs": [
+            ("Can you get the brown waterline stain off?", "Usually. A Full Detail takes care of a mild one. If it has been there a long time or the gelcoat is chalky, it may need compounding too. A close-up photo tells us a lot."),
+            ("Do you really come up to Stuart from Boca Raton?", "Yes. Stuart is the north end of the area we cover. We bring the crew and the products, and all we need from you is access and fresh water."),
+            ("Do you go to Port Salerno, Palm City and Jensen Beach?", "Port Salerno, yes. Palm City and Jensen Beach are right at the edge of our area, so call or send the address and we'll give you a straight answer."),
+            ("Will wax stop the river stains?", "It won't stop them, but a waxed hull is easier to clean than bare gelcoat because the stain has less to soak into. Ceramic coating lasts longer than wax and helps the same way."),
+        ],
+        "cta_title": "Send us a photo of the hull.",
+        "cta_body": "Add the length, the make and where the boat sits in Stuart. We'll tell you if it needs a wash, a Full Detail or compounding. The quote is free.",
     },
 }
+
+# Services and steps are the same in every city, so they are written once here. A city page
+# uses them plus the local section and FAQ in its CITY_DATA entry.
+CITY_SERVICES = [
+    ("Captain's Wash", "One wash, no plan needed. We clean the hull sides, deck, non-skid, glass and rails, rinse off the salt and dry it by hand."),
+    ("Full Detail", "The wash, plus everything a wash skips: rust spots, stainless, mild stains, hatch lips, compartments, seats and interior. Start here if the boat has been sitting."),
+    ("Wax Protection", "A Full Detail, then wax applied by machine. It's for gelcoat that's in good shape and needs protecting."),
+    ("Compound + Polish", "For gelcoat that has gone dull or chalky. We cut the oxidation off by machine, then polish until the shine comes back."),
+    ("Ceramic Coating", "Lasts longer than wax and makes the boat easier to wash. We correct the gelcoat first and never coat over oxidation or old wax."),
+    ("Membership Plans", "Washes every week, every two weeks or every month, with photos after each visit. Gold adds a Full Detail every month."),
+]
+CITY_STEPS = [
+    ("Tell us about the boat.", "Length, make and where it sits. Photos of the worst spots help."),
+    ("Get a price in writing.", "We quote what the boat needs. If a wash is enough, we'll tell you."),
+    ("We come to it.", "Give us a way to reach the boat and a fresh water hookup. If the weather is bad, we move the visit."),
+    ("See the photos.", "We send them when we're done, so you can check the work from anywhere."),
+]
+CITY_SHARED_FAQS = [
+    ("How much does it cost?", "It depends on the length, the shape the boat is in and the work it needs. A 30-foot boat that gets washed every week is a much smaller job than one that has gone chalky. Tell us about yours and we'll send a price in writing. Quotes are free."),
+]
 
 
 def require_replace(text: str, old: str, new: str) -> str:
@@ -474,13 +412,18 @@ def render_city_page(slug: str, data: dict, shared_styles: str) -> str:
     city = data["city"]
     canonical_url = f"{BASE_URL}/boat-detailing-{slug}/"
     intro_html = "".join(f"<p>{escape(sentence)}</p>" for sentence in data["intro"] if sentence)
+
+    def service_name(name: str) -> str:
+        href = "/membership/" if name == "Membership Plans" else "/services/"
+        return f'<a href="{href}">{escape(name)}</a>'
+
     services_html = "".join(
-        f'<article class="pw-cityservice"><span>{number:02d}</span><h3>{escape(name)}</h3><p>{escape(description)}</p></article>'
-        for number, (name, description) in enumerate(data["services"], 1)
+        f'<article class="pw-cityservice"><span>{number:02d}</span><h3>{service_name(name)}</h3><p>{escape(description)}</p></article>'
+        for number, (name, description) in enumerate(CITY_SERVICES, 1)
     )
     steps_html = "".join(
         f'<article class="pw-citystep"><span>{number:02d}</span><h3>{escape(name)}</h3><p>{escape(description)}</p></article>'
-        for number, (name, description) in enumerate(data["steps"], 1)
+        for number, (name, description) in enumerate(CITY_STEPS, 1)
     )
     if len(data["neighbors"]) != 2:
         raise RuntimeError(f"{slug} must define exactly two verified neighboring city slugs")
@@ -490,28 +433,34 @@ def render_city_page(slug: str, data: dict, shared_styles: str) -> str:
         for neighbor_slug, neighbor_city in ((item, city_names[item]) for item in data["neighbors"])
     )
 
-    # The local-work block is intentionally absent when no verified marina or
-    # ramp is supplied. Optional facts render only when their CITY_DATA field is set.
-    local_block = ""
-    if data["marinas"] or data["ramps"]:
-        optional_notes = []
-        if data["local_note"]:
-            optional_notes.append(data["local_note"])
-        if data["neighborhoods"]:
-            optional_notes.append("We also serve boats around " + ", ".join(data["neighborhoods"]) + ".")
-        notes_html = "".join(f"<p>{escape(note)}</p>" for note in optional_notes)
-        location_groups = []
-        if data["marinas"]:
-            marina_items = "".join(f"<li>{escape(marina)}</li>" for marina in data["marinas"])
-            location_groups.append(f'<div><h3>Marinas</h3><ul>{marina_items}</ul></div>')
-        if data["ramps"]:
-            ramp_items = "".join(f"<li>{escape(ramp)}</li>" for ramp in data["ramps"])
-            location_groups.append(f'<div><h3>Ramps &amp; launch areas</h3><ul>{ramp_items}</ul></div>')
-        local_block = (
-            f'<section class="pw-citylocal pw-section pw-wrap"><div><div class="pw-kicker pw-eyebrow pw-muted">Local access</div>'
-            f'<h2>Where we work<br> in {escape(city)}.</h2>{notes_html}</div>'
-            f'<div class="pw-citylocallists">{"".join(location_groups)}</div></section>'
-        )
+    body_html = "".join(f"<p>{escape(paragraph)}</p>" for paragraph in data["local_body"])
+    note_items = "".join(
+        f"<div><h3>{escape(name)}</h3><p>{escape(text)}</p></div>" for name, text in data["local_notes"]
+    )
+    local_block = (
+        f'<section class="pw-citylocal pw-citystory pw-section pw-wrap"><div><div class="pw-kicker pw-eyebrow pw-muted">Boats in {escape(city)}</div>'
+        f'<h2>{escape(data["local_heading"])}</h2>{body_html}</div>'
+        f'<div class="pw-citynotes">{note_items}</div></section>'
+    )
+
+    faqs = [*data["faqs"], *CITY_SHARED_FAQS]
+    faq_items = "".join(
+        f'<details class="pw-cityfaqitem"><summary>{escape(question)}</summary><p>{escape(answer)}</p></details>'
+        for question, answer in faqs
+    )
+    faq_block = (
+        '<section class="pw-cityfaq pw-section pw-wrap"><div><div class="pw-kicker pw-eyebrow pw-muted">Good to know</div>'
+        f'<h2>Questions from<br> boat owners.</h2></div><div>{faq_items}</div></section>'
+    )
+    faq_data = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": question, "acceptedAnswer": {"@type": "Answer", "text": answer}}
+            for question, answer in faqs
+        ],
+    }
+    faq_schema = f'<script type="application/ld+json">{json.dumps(faq_data, separators=(",", ":"))}</script>\n'
 
     business_schema = {
         "@context": "https://schema.org",
@@ -544,11 +493,9 @@ def render_city_page(slug: str, data: dict, shared_styles: str) -> str:
             "COUNTY": escape(data["county"]),
             "INTRO_HTML": intro_html,
             "LOCAL_BLOCK": local_block,
-            "SERVICES_LEAD": escape(data["services_lead"]),
-            "SERVICES_HEADING": escape(data["services_heading"]),
+            "FAQ_BLOCK": faq_block,
+            "FAQ_SCHEMA": faq_schema,
             "SERVICES_HTML": services_html,
-            "PROCESS_LEAD": escape(data["process_lead"]),
-            "PROCESS_HEADING": escape(data["process_heading"]),
             "STEPS_HTML": steps_html,
             "NEIGHBOR_LINKS": neighbor_links,
             "CTA_TITLE": escape(data["cta_title"]),

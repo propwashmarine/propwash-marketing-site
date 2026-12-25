@@ -34,12 +34,20 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
 #pw-redesign-v3 .pw-cityintro p{font-size:15px;line-height:1.72;color:#D5E0EB}
 #pw-redesign-v3 .pw-cityheroactions{display:flex;gap:14px;flex-wrap:wrap;margin-top:31px}
 #pw-redesign-v3 .pw-citylocal{background:#10243B;border-bottom:1px solid var(--pw-line);display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
-#pw-redesign-v3 .pw-citylocallists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
-#pw-redesign-v3 .pw-citylocallists>div:only-child{grid-column:1/-1}
-#pw-redesign-v3 .pw-citylocallists h3{font-size:15px;letter-spacing:.08em;color:#D9E4EF;margin:0 0 15px}
-#pw-redesign-v3 .pw-citylocal ul{list-style:none;padding:0;margin:0;border-top:1px solid #425268}
-#pw-redesign-v3 .pw-citylocal li{padding:18px 0;border-bottom:1px solid #425268;font:400 23px/1.2 Oswald,Arial,sans-serif;text-transform:uppercase}
 #pw-redesign-v3 .pw-citylocal p{font-size:13px;line-height:1.8;color:#B9C7D5;margin-top:18px}
+#pw-redesign-v3 .pw-citystory p{font-size:15px;line-height:1.75;color:#D5E0EB}
+#pw-redesign-v3 .pw-citynotes{border-top:1px solid #425268}
+#pw-redesign-v3 .pw-citynotes>div{padding:22px 0;border-bottom:1px solid #425268}
+#pw-redesign-v3 .pw-citynotes h3{font-size:22px}
+#pw-redesign-v3 .pw-citynotes p{margin-top:8px}
+#pw-redesign-v3 .pw-cityfaq{background:#0A1A2F;display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+#pw-redesign-v3 .pw-cityfaqitem{border-bottom:1px solid #425268}
+#pw-redesign-v3 .pw-cityfaqitem:first-child{border-top:1px solid #425268}
+#pw-redesign-v3 .pw-cityfaqitem summary{list-style:none;cursor:pointer;padding:20px 0;display:flex;justify-content:space-between;gap:22px;align-items:center;font:400 20px/1.3 Oswald,Arial,sans-serif;text-transform:uppercase;color:#F4F8FC}
+#pw-redesign-v3 .pw-cityfaqitem summary::-webkit-details-marker{display:none}
+#pw-redesign-v3 .pw-cityfaqitem summary:after{content:'+';font:400 26px/1 Oswald,Arial,sans-serif;color:#70B8FF;flex:none}
+#pw-redesign-v3 .pw-cityfaqitem[open] summary:after{content:'\2013'}
+#pw-redesign-v3 .pw-cityfaqitem p{margin:0 0 22px;font-size:15px;line-height:1.75;color:#C3D0DE}
 #pw-redesign-v3 .pw-cityservices{background:#E8EFF6;color:#0A1A2F}
 #pw-redesign-v3 .pw-cityservices .pw-muted{color:#52657A}
 #pw-redesign-v3 .pw-cityservices .pw-sectionhead>p{max-width:500px;color:#40546A;line-height:1.8}
@@ -47,14 +55,16 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
 #pw-redesign-v3 .pw-cityservice{padding:28px 25px 31px;border-right:1px solid #AEBFD0;border-bottom:1px solid #AEBFD0;min-height:205px}
 #pw-redesign-v3 .pw-cityservice span{display:block;font-size:10px;color:#5E7287;letter-spacing:.12em;margin-bottom:31px}
 #pw-redesign-v3 .pw-cityservice h3{font-size:23px;margin-bottom:12px}
-#pw-redesign-v3 .pw-cityservice p{font-size:12px;line-height:1.75;color:#40546A}
+#pw-redesign-v3 .pw-cityservice h3 a{border-bottom:1px solid #AEBFD0}
+#pw-redesign-v3 .pw-cityservice h3 a:hover{border-color:#0969C5;color:#0969C5}
+#pw-redesign-v3 .pw-cityservice p{font-size:14px;line-height:1.75;color:#40546A}
 #pw-redesign-v3 .pw-cityprocess{background:#0D2035}
 #pw-redesign-v3 .pw-cityprocess .pw-sectionhead>p{max-width:490px;line-height:1.8}
 #pw-redesign-v3 .pw-citysteps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid #425268;border-left:1px solid #425268}
 #pw-redesign-v3 .pw-citystep{padding:30px 23px 33px;border-right:1px solid #425268;border-bottom:1px solid #425268;min-height:265px}
 #pw-redesign-v3 .pw-citystep>span{font:400 38px/1 Oswald,Arial,sans-serif;color:#7590AB}
 #pw-redesign-v3 .pw-citystep h3{font-size:19px;margin:31px 0 12px}
-#pw-redesign-v3 .pw-citystep p{font-size:12px;line-height:1.8;color:#AFBDCD}
+#pw-redesign-v3 .pw-citystep p{font-size:14px;line-height:1.8;color:#AFBDCD}
 #pw-redesign-v3 .pw-cityneighbors{display:flex;justify-content:space-between;gap:25px;align-items:center;padding-top:27px;padding-bottom:27px;border-top:1px solid #425268;background:#10243B}
 #pw-redesign-v3 .pw-cityneighborlinks{display:flex;gap:12px;flex-wrap:wrap}
 #pw-redesign-v3 .pw-cityneighborlinks a{border:1px solid #52667B;padding:12px 15px;font-size:11px}
@@ -66,7 +76,7 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
 #pw-redesign-v3 .pw-citycontact a:first-child{font:400 31px/1 Oswald,Arial,sans-serif;color:#F4F8FC}
 #pw-redesign-v3 .pw-cityfooter .pw-logo{min-width:0}
 #pw-redesign-v3 .pw-cityfooter .pw-wordmark img{width:128px;height:auto;object-fit:contain}
-@container(max-width:800px){#pw-redesign-v3 .pw-citynav .pw-navlinks{display:none}#pw-redesign-v3 .pw-cityhero{min-height:620px}#pw-redesign-v3 .pw-cityservicegrid{grid-template-columns:repeat(2,1fr)}#pw-redesign-v3 .pw-citysteps{grid-template-columns:repeat(2,1fr)}#pw-redesign-v3 .pw-citylocal,#pw-redesign-v3 .pw-citycta{grid-template-columns:1fr}#pw-redesign-v3 .pw-cityneighbors{align-items:flex-start;flex-direction:column}}
+@container(max-width:800px){#pw-redesign-v3 .pw-citynav .pw-navlinks{display:none}#pw-redesign-v3 .pw-cityhero{min-height:620px}#pw-redesign-v3 .pw-cityservicegrid{grid-template-columns:repeat(2,1fr)}#pw-redesign-v3 .pw-citysteps{grid-template-columns:repeat(2,1fr)}#pw-redesign-v3 .pw-citylocal,#pw-redesign-v3 .pw-cityfaq,#pw-redesign-v3 .pw-citycta{grid-template-columns:1fr}#pw-redesign-v3 .pw-cityfaq{gap:29px}#pw-redesign-v3 .pw-cityneighbors{align-items:flex-start;flex-direction:column}}
 @container(max-width:520px){#pw-redesign-v3 .pw-nav{min-height:79px}#pw-redesign-v3 .pw-navright .pw-login{display:none}#pw-redesign-v3 .pw-cityhero{min-height:570px}#pw-redesign-v3 .pw-cityherobody{padding-top:82px;padding-bottom:55px}#pw-redesign-v3 .pw-cityhero h1{font-size:50px}#pw-redesign-v3 .pw-cityservicegrid,#pw-redesign-v3 .pw-citysteps,#pw-redesign-v3 .pw-citylocallists{grid-template-columns:1fr}#pw-redesign-v3 .pw-citylocallists>div:only-child{grid-column:auto}#pw-redesign-v3 .pw-cityservice,#pw-redesign-v3 .pw-citystep{min-height:0}#pw-redesign-v3 .pw-sectionhead{align-items:start;flex-direction:column}#pw-redesign-v3 .pw-cityneighborlinks{display:grid;width:100%}#pw-redesign-v3 .pw-footertop{grid-template-columns:1fr}}
 @container(max-width:520px){
  #pw-redesign-v3 .pw-cityherobody{display:grid;align-content:end;row-gap:0;padding-top:48px;padding-bottom:42px}
@@ -83,7 +93,7 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
 </style>
 <script type="application/ld+json">{{BUSINESS_SCHEMA}}</script>
 <script type="application/ld+json">{{BREADCRUMB_SCHEMA}}</script>
-</head>
+{{FAQ_SCHEMA}}</head>
 <body>
 <div id="pw-redesign-v3">
   <header class="pw-citynav">
@@ -101,21 +111,21 @@ html{scroll-behavior:smooth}body{margin:0;background:#0A1A2F;color:#F4F8FC;font-
         <div class="pw-kicker pw-eyebrow">Mobile service / {{COUNTY}}</div>
         <h1>Boat Detailing in {{CITY}}, FL</h1>
         <div class="pw-cityintro">{{INTRO_HTML}}</div>
-        <div class="pw-cityheroactions"><a class="pw-cta" href="/#pw-quote">Tell us the boat <span class="pw-arrow" aria-hidden="true"></span></a><a class="pw-cta pw-outline" href="/#pw-services">View services</a></div>
+        <div class="pw-cityheroactions"><a class="pw-cta" href="/#pw-quote">Get a free quote <span class="pw-arrow" aria-hidden="true"></span></a><a class="pw-cta pw-outline" href="tel:+15612918554">Call (561) 291-8554</a></div>
       </div>
     </section>
 {{LOCAL_BLOCK}}
     <section class="pw-cityservices pw-section pw-wrap">
-      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">Services for {{CITY}}</div><h2>{{SERVICES_HEADING}}</h2></div><p>{{SERVICES_LEAD}}</p></div>
+      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">Boat detailing services</div><h2>What we do.</h2></div><p>Not sure which one you need? Send photos and we'll tell you. Every job is quoted for your boat.</p></div>
       <div class="pw-cityservicegrid">{{SERVICES_HTML}}</div>
     </section>
     <section class="pw-cityprocess pw-section pw-wrap">
-      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">A clear dockside process</div><h2>{{PROCESS_HEADING}}</h2></div><p>{{PROCESS_LEAD}}</p></div>
+      <div class="pw-sectionhead"><div><div class="pw-kicker pw-eyebrow pw-muted">What to expect</div><h2>How it works.</h2></div><p>You know the price before we start, and you see the work when we finish.</p></div>
       <div class="pw-citysteps">{{STEPS_HTML}}</div>
     </section>
-    <nav class="pw-cityneighbors pw-wrap" aria-label="Nearby service areas"><span class="pw-eyebrow">Nearby service areas</span><div class="pw-cityneighborlinks">{{NEIGHBOR_LINKS}}</div></nav>
+{{FAQ_BLOCK}}    <nav class="pw-cityneighbors pw-wrap" aria-label="Nearby service areas"><span class="pw-eyebrow">Nearby service areas</span><div class="pw-cityneighborlinks">{{NEIGHBOR_LINKS}}</div></nav>
     <section class="pw-citycta pw-wrap">
-      <div><div class="pw-kicker pw-eyebrow pw-muted">A quote built for the boat</div><h2>{{CTA_TITLE}}</h2><p>{{CTA_BODY}}</p><a class="pw-cta" href="/#pw-quote">Request a quote <span class="pw-arrow" aria-hidden="true"></span></a></div>
+      <div><div class="pw-kicker pw-eyebrow pw-muted">Free quote</div><h2>{{CTA_TITLE}}</h2><p>{{CTA_BODY}}</p><a class="pw-cta" href="/#pw-quote">Request a quote <span class="pw-arrow" aria-hidden="true"></span></a></div>
       <div class="pw-citycontact"><span class="pw-eyebrow">Meet us dockside</span><a href="tel:+15612918554">(561) 291-8554</a><a href="mailto:info@propwashmarine.com">info@propwashmarine.com</a><a href="https://instagram.com/propwashmarine" target="_blank" rel="noopener">@propwashmarine</a></div>
     </section>
   </main>
