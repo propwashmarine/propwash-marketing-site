@@ -23,7 +23,7 @@ When the folder is deployed on Netlify, enable form-detection notifications or c
 
 ## Lead source tracking
 
-`lead-source.js` loads on every page and remembers the last known origin (tracked link, ad click or referring site) for 90 days. Both forms send it to `netlify/functions/lead-intake.js`, and `netlify/lib/lead-source.js` turns it into the CRM source and a plain label such as "Instagram bio". Tracked short links (`/ig`, `/card`, `/dock?c=CODE` and others) live in `_redirects`.
+`lead-source.js` loads on every page and remembers the last known origin (tracked link, ad click or referring site) for 90 days. Both forms send it to `netlify/functions/lead-intake.js`, and `netlify/lib/lead-source.js` turns it into the CRM source and a plain label such as "Instagram bio". Tracked short links (`/ig`, `/card`, `/friend`, `/dock?c=CODE` and others) live in `_redirects`.
 
 ## App page
 
