@@ -470,7 +470,7 @@ def render_city_page(slug: str, data: dict, shared_styles: str) -> str:
         "url": canonical_url,
         "telephone": "+1-561-291-8554",
         "areaServed": city,
-        "sameAs": ["https://instagram.com/propwashmarine"],
+        "sameAs": ["https://instagram.com/propwashmarine", "https://nextdoor.com/page/propwash-marine-detailing-boca-raton-fl/"],
     }
     breadcrumb_schema = {
         "@context": "https://schema.org",
@@ -523,7 +523,7 @@ def render_membership_page(shared_styles: str) -> str:
         "url": canonical_url,
         "telephone": "+1-561-291-8554",
         "areaServed": ["Stuart", "Boca Raton", "Fort Lauderdale"],
-        "sameAs": ["https://instagram.com/propwashmarine"],
+        "sameAs": ["https://instagram.com/propwashmarine", "https://nextdoor.com/page/propwash-marine-detailing-boca-raton-fl/"],
     }
     breadcrumb_schema = {
         "@context": "https://schema.org",
@@ -896,7 +896,7 @@ business_schema = {
     "telephone": "+1-561-291-8554",
     "image": "https://propwashmarine.com/assets/v4/hero-poster.webp",
     "areaServed": ["Stuart", "Boca Raton", "Fort Lauderdale"],
-    "sameAs": ["https://instagram.com/propwashmarine"],
+    "sameAs": ["https://instagram.com/propwashmarine", "https://nextdoor.com/page/propwash-marine-detailing-boca-raton-fl/"],
 }
 
 document = f'''<!doctype html>
@@ -963,7 +963,7 @@ def render_services_page(shared_styles: str) -> str:
         "url": canonical_url,
         "telephone": "+1-561-291-8554",
         "areaServed": ["Stuart", "Boca Raton", "Fort Lauderdale"],
-        "sameAs": ["https://instagram.com/propwashmarine"],
+        "sameAs": ["https://instagram.com/propwashmarine", "https://nextdoor.com/page/propwash-marine-detailing-boca-raton-fl/"],
     }
     breadcrumb_schema = {
         "@context": "https://schema.org",
@@ -1022,7 +1022,7 @@ def render_gallery_page(shared_styles: str) -> str:
         "url": canonical_url,
         "telephone": "+1-561-291-8554",
         "areaServed": ["Stuart", "Boca Raton", "Fort Lauderdale"],
-        "sameAs": ["https://instagram.com/propwashmarine"],
+        "sameAs": ["https://instagram.com/propwashmarine", "https://nextdoor.com/page/propwash-marine-detailing-boca-raton-fl/"],
     }
     breadcrumb_schema = {
         "@context": "https://schema.org",
@@ -1081,7 +1081,7 @@ def render_faq_page(shared_styles: str) -> str:
         "url": canonical_url,
         "telephone": "+1-561-291-8554",
         "areaServed": ["Stuart", "Boca Raton", "Fort Lauderdale"],
-        "sameAs": ["https://instagram.com/propwashmarine"],
+        "sameAs": ["https://instagram.com/propwashmarine", "https://nextdoor.com/page/propwash-marine-detailing-boca-raton-fl/"],
     }
     breadcrumb_schema = {
         "@context": "https://schema.org",
