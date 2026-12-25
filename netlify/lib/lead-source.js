@@ -15,6 +15,7 @@ const TAGGED = {
   linkedin: ["Other", "LinkedIn"],
   email: ["Other", "Email"],
   "business-card": ["In-Person", "Business card"],
+  "referral-card": ["Referral", "Referral card"],
   truck: ["In-Person", "Truck"],
   "boat-show": ["Event", "Boat show"],
   "dock-mail": ["Other", "Dock mailer"],
