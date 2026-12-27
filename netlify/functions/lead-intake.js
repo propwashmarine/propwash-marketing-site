@@ -115,6 +115,7 @@ function buildFieldRows(type, record) {
     rows.push(
       ["Service interest", record.serviceInterest],
       ["How they heard about us", record.referralSource],
+      ["Thank-you card code", cardCode(record)],
       ["Notes", record.notes]
     );
   } else {
@@ -221,8 +222,15 @@ function extraNotes(pairs) {
   return pairs.filter(([, v]) => clean(v)).map(([label, v]) => `${label}: ${clean(v)}`).join("\n");
 }
 
+// The code written on a thank-you card. The CRM looks it up on the lead and
+// shows whose card it is and whether the coupon is still good.
+function cardCode(r) {
+  return clean(r.cardCode).toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12);
+}
+
 function toLead(r) {
   const referral = clean(r.referralSource);
+  const origin = leadSource(r.attribution, referral);
   return {
     first_name: clean(r.firstName),
     last_name: clean(r.lastName),
@@ -232,7 +240,8 @@ function toLead(r) {
     maker: clean(r.makeModel),
     location: clean(r.boatLocation),
     service: clean(r.serviceInterest),
-    ...leadSource(r.attribution, referral),
+    ...origin,
+    referral_code: cardCode(r) || origin.referral_code,
     notes: [
       clean(r.notes),
       extraNotes([
