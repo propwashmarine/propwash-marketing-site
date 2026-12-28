@@ -262,7 +262,7 @@ CITY_DATA = {
         ],
         "local_heading": "The boat ages while you're away.",
         "local_body": [
-            "A boat docked on the Lake Worth Lagoon sits in salt water and full sun even when nobody uses it. Salt dries on the rails and glass. Rust spots start around the screws and hinges. Leave it long enough and the gelcoat turns dull and chalky, which takes compounding to fix.",
+            "A boat docked on the Lake Worth Lagoon sits in salt water and full sun even when nobody uses it. Salt dries on the rails and glass. Rust spots start around the screws and hinges. Leave it long enough and the gelcoat turns dull and chalky. That's oxidation, and removing it takes a compound and polish.",
             "If you're only in Palm Beach for part of the year, plan for the months you're gone. Regular washes keep the salt from building up, and you can look through the photos from every visit wherever you are.",
         ],
         "local_notes": [
@@ -272,7 +272,7 @@ CITY_DATA = {
         ],
         "faqs": [
             ("Do I need to be in Palm Beach when you come?", "No. We need permission to be there, a way to reach the boat and fresh water at the dock. You'll get photos when we finish."),
-            ("My boat sat all summer. What does it need?", "Probably a Full Detail first. Then rub a clean hand along the hull. If it comes away white, the gelcoat is oxidized and needs a compound and polish before wax or ceramic. Send us photos and we'll tell you what we see."),
+            ("My boat sat all summer. What does it need?", "Probably a Full Detail first. Then rub a clean hand along the hull. If it comes away white, the gelcoat is oxidized. Oxidation removal means a compound and polish, and that has to happen before wax or ceramic. Send us photos and we'll tell you what we see."),
             ("Do you go to West Palm Beach, North Palm Beach and Palm Beach Gardens?", "Yes. We go as far north as Stuart, so all three are on our way. Just tell us where the boat is."),
             ("Do you work on sportfish and larger yachts?", "Yes. Towers, extra decks and anything over 50 feet add a lot of surface to clean, so we price those boats individually. Send the length and a few photos."),
         ],
@@ -935,7 +935,7 @@ def render_services_page(shared_styles: str) -> str:
         ("Captain's Wash", "A thorough exterior wash and salt rinse — hull sides, deck, glass, non-skid and rails, dried down by hand. The baseline that keeps salt and grime from setting in between bigger jobs."),
         ("Full Detail", "The complete reset: wash, then brightwork, rust and mild stain removal, hatch lips, compartments, seats and interior. Where most boats start before going onto a plan."),
         ("Wax Protection", "A Full Detail followed by machine-applied wax for added gloss and a real layer of protection. Best for a finish that is already in good shape and needs to stay that way."),
-        ("Compound + Polish", "Machine compounding and polishing to cut oxidation, chalking and light scratches out of the gelcoat, bringing back depth and shine before protection goes on."),
+        ("Compound + Polish", "Oxidation removal for gelcoat that has gone dull or chalky. We take the oxidation and light scratches off by machine, then polish until the shine comes back. Wax or ceramic goes on after that."),
         ("Ceramic Coating", "A longer-lasting ceramic layer over corrected gelcoat for serious gloss, easier washing and months of protection. Prep is matched to the boat — we never coat over oxidation or wax."),
         ("Teak Care", "Cleaning, brightening and finishing for teak decks and accents so the wood stays protected and warm instead of graying out."),
         ("Interior Deep Cleaning", "Seats, headliners, compartments, coolers and cabin surfaces cleaned and conditioned, with attention to the spots that trap moisture and odor."),
