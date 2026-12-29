@@ -10,7 +10,7 @@
 #pw-redesign-v3 .pw-appactions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
 #pw-redesign-v3 .pw-appstage{font-size:13px;line-height:1.7;color:#C2CFDC;max-width:420px;margin-top:18px}
 #pw-redesign-v3 .pw-appphones{position:relative;align-self:end;height:600px}
-#pw-redesign-v3 .pw-appphones img{position:absolute;width:min(300px,54%);border-radius:13.6%/6.65%;box-shadow:0 30px 70px #0008}
+#pw-redesign-v3 .pw-appphones img{position:absolute;width:min(300px,54%);border-radius:14.9%/7.35%;box-shadow:0 30px 70px #0008}
 #pw-redesign-v3 .pw-appphones img:first-child{right:0;top:120px}
 #pw-redesign-v3 .pw-appphones img:last-child{left:0;top:50px}
 #pw-redesign-v3 .pw-appchapter{display:grid;grid-template-columns:.75fr 1.25fr;gap:60px;align-items:center;border-bottom:1px solid var(--pw-line)}
@@ -20,7 +20,7 @@
 @container(min-width:1001px){#pw-redesign-v3 .pw-appchapter:nth-of-type(odd){grid-template-columns:1.25fr .75fr}#pw-redesign-v3 .pw-appchapter:nth-of-type(odd) .pw-appscene{order:-1}}
 /* Stacked phones over the Exuma photo. Later images sit in front. */
 #pw-redesign-v3 .pw-appscene{position:relative;overflow:hidden;aspect-ratio:1.12;background:url(/assets/app/exuma.webp) 78% 40%/190% auto}
-#pw-redesign-v3 .pw-appscene img{position:absolute;width:40%;border-radius:13.6%/6.65%;box-shadow:0 18px 50px #000A}
+#pw-redesign-v3 .pw-appscene img{position:absolute;width:40%;border-radius:14.9%/7.35%;box-shadow:0 18px 50px #000A}
 #pw-redesign-v3 .pw-scene-left .pw-front{left:7%;top:9%;width:43%}
 #pw-redesign-v3 .pw-scene-left .pw-back1{left:33%;top:20%}
 #pw-redesign-v3 .pw-scene-left .pw-back2{left:55%;top:31%;width:38%}
@@ -36,7 +36,7 @@
 #pw-redesign-v3 .pw-appwidescene img{position:absolute;border-radius:3.7%/3.1%;box-shadow:0 24px 60px #000A}
 #pw-redesign-v3 .pw-appwidescene .pw-tabback{width:56%;left:38%;top:9%}
 #pw-redesign-v3 .pw-appwidescene .pw-tabfront{width:60%;left:12%;top:20%}
-#pw-redesign-v3 .pw-appwidescene .pw-tabphone{width:25%;left:0;top:42%;border-radius:13.6%/6.65%}
+#pw-redesign-v3 .pw-appwidescene .pw-tabphone{width:25%;left:0;top:42%;border-radius:14.9%/7.35%}
 #pw-redesign-v3 .pw-appshots{display:grid;grid-auto-flow:column;grid-auto-columns:min(270px,64%);gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:18px;margin-bottom:28px;scrollbar-color:#536073 transparent}
 #pw-redesign-v3 .pw-appshots img,#pw-redesign-v3 .pw-appipads img{width:100%}
 #pw-redesign-v3 .pw-appipads{display:grid;grid-auto-flow:column;grid-auto-columns:min(440px,78%);gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:18px;scrollbar-color:#536073 transparent}
