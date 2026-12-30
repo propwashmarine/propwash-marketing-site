@@ -1,0 +1,24 @@
+
+#pw-redesign-v3 .pw-door{background:#0D2035;border-bottom:1px solid var(--pw-line)}
+#pw-redesign-v3 .pw-doorgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding-top:56px;padding-bottom:70px}
+#pw-redesign-v3 .pw-doorcopy h1{font-size:clamp(40px,5.6cqw,74px);line-height:1.04}
+#pw-redesign-v3 .pw-doorintro{font-size:16px;line-height:1.7;color:#D9E3ED;margin-top:18px;max-width:520px}
+#pw-redesign-v3 .pw-doorform{margin-top:26px;max-width:540px}
+#pw-redesign-v3 .pw-doorform label{display:block;font-size:13px;color:#CED9E5;margin-bottom:14px}
+#pw-redesign-v3 .pw-doorform input{display:block;width:100%;min-height:50px;margin-top:7px;padding:12px 13px;border:1px solid #566779;border-radius:0;background:var(--pw-navy);color:var(--pw-white);font-size:16px}
+#pw-redesign-v3 .pw-doorform input::placeholder{color:#96A6B9}
+#pw-redesign-v3 .pw-doormore{font-size:13px;line-height:1.6;color:#B7C6D6;margin:6px 0 14px;padding-top:16px;border-top:1px solid #F4F8FC30}
+#pw-redesign-v3 .pw-doorpair{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+#pw-redesign-v3 .pw-doorform button{width:100%;justify-content:center;margin-top:6px}
+#pw-redesign-v3 .pw-doorform button:disabled{opacity:.6;cursor:default}
+#pw-redesign-v3 .pw-doorstatus{font-size:14px;margin-top:12px;color:#F5A623}
+#pw-redesign-v3 .pw-doorstatus:empty{display:none}
+#pw-redesign-v3 .pw-doornote{font-size:12px;line-height:1.7;color:#B7C6D6;margin-top:12px}
+#pw-redesign-v3 .pw-doornote a,#pw-redesign-v3 .pw-doorcall a,#pw-redesign-v3 .pw-doordone a{color:#70B8FF;border-bottom:1px solid #70B8FF66}
+#pw-redesign-v3 .pw-doorcall{font-size:15px;color:#D9E3ED;margin-top:20px}
+#pw-redesign-v3 .pw-doorhp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#pw-redesign-v3 .pw-doorphoto{width:100%;height:100%;max-height:760px;object-fit:cover;object-position:50% 40%}
+#pw-redesign-v3 .pw-doordone{margin-top:28px;max-width:540px;border:1px solid #526A83;background:#0A1A2F;padding:26px}
+#pw-redesign-v3 .pw-doordone h2{font-size:30px}
+#pw-redesign-v3 .pw-doordone p{font-size:15px;line-height:1.75;color:#D9E3ED;margin-top:10px}
+@container(max-width:800px){#pw-redesign-v3 .pw-doorgrid{grid-template-columns:1fr;gap:34px;padding-top:30px;padding-bottom:44px}#pw-redesign-v3 .pw-doorphoto{max-height:420px}}

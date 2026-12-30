@@ -1,6 +1,7 @@
 // Single intake point for the site's lead forms: quote requests (/membership/
 // and homepage) and membership inquiries (/membership/ Platinum invite and the
-// homepage Silver/Gold/Platinum form).
+// homepage Silver/Gold/Platinum form), plus the short door hanger form on
+// /dockside/, which is a quote request where only the email is required.
 // The Base44 portal is the system of record: writeToBackend() runs first and
 // decides the visitor's result. The Resend admin email is a best-effort
 // notification after it — an email failure is logged, never shown to the
@@ -15,6 +16,7 @@ const FROM_ADDRESS = "Propwash Leads <leads@propwashmarine.com>";
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const REQUIRED_FIELDS = ["boatLength", "boatLocation", "firstName", "lastName", "phone", "email"];
+const DOOR_REQUIRED_FIELDS = ["email"];
 
 exports.handler = async (event) => {
   if (event.httpMethod !== "POST") {
@@ -33,12 +35,13 @@ exports.handler = async (event) => {
     return json(200, { ok: true });
   }
 
-  const type = record.type === "invite" ? "invite" : record.type === "quote" ? "quote" : null;
+  const isDoor = record.type === "door";
+  const type = record.type === "invite" ? "invite" : record.type === "quote" || isDoor ? "quote" : null;
   if (!type) {
     return json(400, { ok: false, error: "Missing or invalid request type." });
   }
 
-  const missing = REQUIRED_FIELDS.filter((field) => !isNonEmpty(record[field]));
+  const missing = (isDoor ? DOOR_REQUIRED_FIELDS : REQUIRED_FIELDS).filter((field) => !isNonEmpty(record[field]));
   if (missing.length) {
     return json(400, { ok: false, error: `Missing required field(s): ${missing.join(", ")}.` });
   }
@@ -48,7 +51,7 @@ exports.handler = async (event) => {
 
   let saved = true;
   try {
-    await writeToBackend({ type, ...record });
+    await writeToBackend({ ...record, type });
   } catch (err) {
     saved = false;
     console.error(`lead-intake: BASE44 WRITE FAILED (${type}) — lead NOT saved to portal: ${err.message}`);
@@ -98,6 +101,7 @@ function tierOf(record) {
 }
 
 function pageOf(record) {
+  if (record.type === "door") return "the door hanger page, propwashmarine.com/dockside/";
   return record.formSource === "home" ? "propwashmarine.com (homepage)" : "propwashmarine.com/membership/";
 }
 
@@ -134,6 +138,12 @@ function buildFieldRows(type, record) {
   return rows;
 }
 
+// The door hanger form can arrive with nothing but an email.
+function whoOf(record) {
+  const name = [record.firstName, record.lastName].map(clean).filter(Boolean).join(" ") || clean(record.email);
+  return clean(record.boatLength) ? `${name} (${clean(record.boatLength)}ft)` : name;
+}
+
 async function sendLeadEmail(type, record) {
   const apiKey = process.env.RESEND_API_KEY;
   // LEAD_NOTIFY_EMAIL may list several recipients, comma-separated.
@@ -145,7 +155,7 @@ async function sendLeadEmail(type, record) {
   const subject =
     type === "invite"
       ? `[Propwash Lead] ${tierOf(record) === "Platinum" ? "Platinum invite" : `${tierOf(record)} membership inquiry`} — ${record.firstName} ${record.lastName} (${record.boatLength}ft)`
-      : `[Propwash Lead] Quote request — ${record.firstName} ${record.lastName} (${record.boatLength}ft)`;
+      : `[Propwash Lead] Quote request — ${whoOf(record)}`;
 
   const rows = buildFieldRows(type, record)
     .map(([label, value]) => `<tr><td style="padding:4px 12px 4px 0;color:#667;"><strong>${esc(label)}</strong></td><td style="padding:4px 0;">${esc(value) || "—"}</td></tr>`)

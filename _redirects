@@ -27,3 +27,8 @@
 # Dock mailers and door-knock sheets print /dock?c=CODE.
 /dock  c=:code  /?utm_source=dock-mail&utm_medium=print&utm_campaign=:code#pw-quote  302
 /dock           /?utm_source=dock-mail&utm_medium=print#pw-quote                     302
+
+# The QR code on the printed door hangers. Never remove this one: it is on paper.
+# /door?c=CODE keeps a street or batch code, like /dock above.
+/door  c=:code  /dockside/?utm_source=door-hanger&utm_medium=print&utm_campaign=:code  302
+/door           /dockside/?utm_source=door-hanger&utm_medium=print                     302

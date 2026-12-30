@@ -19,6 +19,7 @@ const TAGGED = {
   truck: ["In-Person", "Truck"],
   "boat-show": ["Event", "Boat show"],
   "dock-mail": ["Other", "Dock mailer"],
+  "door-hanger": ["In-Person", "Door hanger"],
   rebook_nudge: ["Repeat Customer", "Rebook reminder"],
 };
 // ig, fb, msg and an are what Meta fills in for {{site_source_name}} on an ad.
@@ -54,6 +55,8 @@ const AD_CLICKS = {
   msclkid: ["Other", "Bing ad"],
   ttclid: ["Other", "TikTok ad"],
 };
+// Printed pieces whose utm_campaign is a street or batch code.
+const CODED = ["dock-mail", "door-hanger"];
 const PAID_MEDIUM = /^(cpc|ppc|paid|paid[-_]social|ads?)$/;
 
 // Form answers the CRM spells differently or has no option for.
@@ -70,7 +73,7 @@ function trackedOrigin(a) {
     const name = TAG_ALIASES[key] || key;
     const [source, label] = Object.hasOwn(TAGGED, name) ? TAGGED[name] : ["Other", sentence(words(a.utm_source))];
     // A dock code is an identifier, so its dash stays: "Dock mailer BOCA-12".
-    const campaign = name === "dock-mail" ? a.utm_campaign.toUpperCase() : words(a.utm_campaign);
+    const campaign = CODED.includes(name) ? a.utm_campaign.toUpperCase() : words(a.utm_campaign);
     // The CRM's lead results give "Instagram ad" its own row, so keep this shape.
     if (PAID_MEDIUM.test(a.utm_medium.toLowerCase())) {
       return { source, detail: [`${label} ad`, campaign].filter(Boolean).join(" · ") };
@@ -116,8 +119,8 @@ function leadSource(attribution, answer) {
     utm_medium: a.utm_medium,
     utm_campaign: a.utm_campaign,
     landing_page: a.landing_page,
-    // Dock mailer and partner codes, so the CRM ties the lead to its batch.
-    referral_code: a.utm_source === "dock-mail" ? a.utm_campaign : "",
+    // Dock mailer and door hanger codes, so the CRM ties the lead to its batch.
+    referral_code: CODED.includes(a.utm_source) ? a.utm_campaign : "",
   };
 }
 
