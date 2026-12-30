@@ -45,7 +45,8 @@
       var done=document.createElement('div');
       done.className='pw-doordone';
       done.tabIndex=-1;
-      done.innerHTML='<h2>Got it. Thank you.</h2><p>We’ll email you back about your boat. A few photos help us quote it, so text them to <a href="sms:+15612918554">(561) 291-8554</a> if you have some.</p>';
+      done.innerHTML='<h2>Got it. Thank you.</h2><p>We’ll email you back about your boat. A few photos help us quote it, so text them to <a href="sms:+15612918554">(561) 291-8554</a> if you have some.</p>'
+        +'<div class="pw-doorapp"><img src="../assets/app/hero-my-slip-v2.webp" width="640" height="1300" alt="My Slip in the Propwash app, showing a boat and its next visit"><div><h3>We have an app, too.</h3><p>It shows your visits, photos and service history.</p><a class="pw-cta" href="/app/">See the app</a></div></div>';
       form.replaceWith(done);
       done.focus();
       if(window.gtag)gtag('event','generate_lead',{form:'door_hanger'});

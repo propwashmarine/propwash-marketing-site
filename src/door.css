@@ -21,4 +21,8 @@
 #pw-redesign-v3 .pw-doordone{margin-top:28px;max-width:540px;border:1px solid #526A83;background:#0A1A2F;padding:26px}
 #pw-redesign-v3 .pw-doordone h2{font-size:30px}
 #pw-redesign-v3 .pw-doordone p{font-size:15px;line-height:1.75;color:#D9E3ED;margin-top:10px}
+#pw-redesign-v3 .pw-doorapp{display:grid;grid-template-columns:120px 1fr;gap:22px;align-items:center;margin-top:24px;padding-top:24px;border-top:1px solid #F4F8FC30}
+#pw-redesign-v3 .pw-doorapp img{width:100%;height:auto}
+#pw-redesign-v3 .pw-doorapp h3{font-size:22px;line-height:1.2}
+#pw-redesign-v3 .pw-doordone .pw-doorapp .pw-cta{display:inline-flex;margin-top:16px;color:#0A1A2F;border-bottom:0}
 @container(max-width:800px){#pw-redesign-v3 .pw-doorgrid{grid-template-columns:1fr;gap:34px;padding-top:30px;padding-bottom:44px}#pw-redesign-v3 .pw-doorlogo{display:none}}
