@@ -25,6 +25,10 @@ When the folder is deployed on Netlify, enable form-detection notifications or c
 
 `lead-source.js` loads on every page and remembers the last known origin (tracked link, ad click or referring site) for 90 days. Both forms send it to `netlify/functions/lead-intake.js`, and `netlify/lib/lead-source.js` turns it into the CRM source and a plain label such as "Instagram bio". Tracked short links (`/ig`, `/card`, `/friend`, `/dock?c=CODE` and others) live in `_redirects`.
 
+## Door hanger page
+
+The QR code on the printed door hangers opens `/door`, which `_redirects` sends to `/dockside/`. Only the email is required there. The lead lands in the CRM as "Door hanger". `python3 build_content.py` builds the page from `src/door-page.html` and `src/door.css`. It is kept out of search.
+
 ## App page
 
 `/app/` shows the app and `/app/download/` takes emails until it is released. Both are built by `python3 build_content.py` from `src/app-page.html`, `src/app-download.html` and `src/app.css`. Emails go through `netlify/functions/app-waitlist.js` to the CRM (Leads > App list).

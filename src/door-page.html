@@ -1,0 +1,60 @@
+    <section class="pw-door">
+      <div class="pw-doorgrid pw-wrap">
+        <div class="pw-doorcopy">
+          <h1>We detail boats right at your dock.</h1>
+          <p class="pw-doorintro">Thanks for scanning. Leave your email and we&rsquo;ll get back to you with a free quote. You don&rsquo;t have to move the boat.</p>
+          <form class="pw-doorform" id="pw-doorform">
+            <label>Your email<input name="email" type="email" autocomplete="email" maxlength="200" placeholder="you@example.com" required></label>
+            <p class="pw-doormore">These help us quote it. Skip any you like.</p>
+            <div class="pw-doorpair">
+              <label>First name<input name="firstName" autocomplete="given-name" maxlength="60"></label>
+              <label>Phone<input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+              <label>Boat length (ft)<input name="boatLength" inputmode="numeric" maxlength="5" placeholder="32"></label>
+              <label>Make and model<input name="makeModel" maxlength="100" placeholder="Grady-White 285"></label>
+            </div>
+            <label>Address where the boat sits<input name="boatLocation" autocomplete="street-address" maxlength="200"></label>
+            <span class="pw-doorhp" aria-hidden="true"><label>Leave this empty<input name="company" tabindex="-1" autocomplete="off"></label></span>
+            <button class="pw-cta" type="submit">Get my free quote</button>
+            <p class="pw-doorstatus" role="alert"></p>
+            <p class="pw-doornote">We&rsquo;ll use this to reply about your boat. <a href="/privacy">Privacy Policy</a></p>
+          </form>
+          <p class="pw-doorcall">Rather talk? Call or text <a href="tel:+15612918554">(561) 291-8554</a>.</p>
+        </div>
+        <img class="pw-doorlogo" src="../assets/dockside/logo.webp" width="1000" height="630" alt="Propwash Marine Detailing">
+      </div>
+    </section>
+<script>
+(function(){
+  var form=document.getElementById('pw-doorform');
+  var button=form.querySelector('button');
+  var status=form.querySelector('.pw-doorstatus');
+  var label=button.textContent;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    status.textContent='';
+    button.disabled=true;
+    button.textContent='Sending…';
+    var data={type:'door',attribution:window.pwLeadSource?window.pwLeadSource():null};
+    new FormData(form).forEach(function(value,name){data[name]=value;});
+    fetch('/.netlify/functions/lead-intake',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(data)
+    }).then(function(res){
+      if(!res.ok)throw new Error('bad status');
+      var done=document.createElement('div');
+      done.className='pw-doordone';
+      done.tabIndex=-1;
+      done.innerHTML='<h2>Got it. Thank you.</h2><p>We’ll email you back about your boat. A few photos help us quote it, so text them to <a href="sms:+15612918554">(561) 291-8554</a> if you have some.</p>'
+        +'<div class="pw-doorapp"><img src="../assets/app/hero-my-slip-v2.webp" width="640" height="1300" alt="My Slip in the Propwash app, showing a boat and its next visit"><div><h3>We have an app, too.</h3><p>It shows your visits, photos and service history.</p><a class="pw-cta" href="/app/">See the app</a></div></div>';
+      form.replaceWith(done);
+      done.focus();
+      if(window.gtag)gtag('event','generate_lead',{form:'door_hanger'});
+    }).catch(function(){
+      button.disabled=false;
+      button.textContent=label;
+      status.textContent='That didn’t go through. Try again, or text us at (561) 291-8554.';
+    });
+  });
+})();
+</script>

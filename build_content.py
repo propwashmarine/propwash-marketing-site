@@ -10,11 +10,13 @@ Sources
   assets/work/<slug>/...     photos for a job (already resized, committed)
   content/app.json           the App Store link, empty until the app is released
   src/app-*.html             the app page and the "not out yet" page
+  src/door-page.html         where the door hanger's QR code lands
 
 Outputs
   work/index.html, work/<slug>/index.html
   blog/index.html, blog/<slug>/index.html
   app/index.html, app/download/index.html
+  dockside/index.html
   a "Recent work" strip in each matching city page and in the gallery page
   sitemap.xml entries for every page above
 
@@ -336,6 +338,15 @@ def render_app_download(store_url: str) -> str:
     return with_head(page, f"<meta name=\"robots\" content=\"noindex\">\n{forward}<style>{(ROOT / 'src' / 'app.css').read_text()}</style>\n")
 
 
+def render_door() -> str:
+    """Where the door hanger's QR code lands (/door in _redirects). Kept out of search and the sitemap."""
+    page = shell_page(1, title="Free Quote at Your Dock | Propwash Marine Detailing",
+                      description="We detail boats right at your dock. Leave your email and we'll get back to you with a free quote.",
+                      canonical=f"{BASE_URL}/dockside/", image=f"{BASE_URL}/assets/app/app-banner.jpg", og_type="website",
+                      schemas=[], main=(ROOT / "src" / "door-page.html").read_text())
+    return with_head(page, f"<meta name=\"robots\" content=\"noindex\">\n<style>{(ROOT / 'src' / 'door.css').read_text()}</style>\n")
+
+
 def strip_html(jobs: list[dict], prefix: str, heading: str) -> str:
     cards = "".join(work_card(j, prefix) for j in jobs[:3])
     return (f'{MARK_START}<section class="pw-recentwork pw-section pw-wrap"><div class="pw-sectionhead"><div>'
@@ -388,6 +399,7 @@ def main(check: bool = False) -> None:
     store_url = app_store_url()
     write(ROOT / "app" / "index.html", render_app(store_url), check)
     write(ROOT / "app" / "download" / "index.html", render_app_download(store_url), check)
+    write(ROOT / "dockside" / "index.html", render_door(), check)
     urls.append(f"{BASE_URL}/app/")
     if check:
         print(f"{len(jobs)} job page(s), {len(posts)} post(s) valid")
